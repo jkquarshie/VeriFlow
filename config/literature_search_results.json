@@ -1,0 +1,66 @@
+{
+  "query": "union wage premium fixed effects",
+  "timestamp_utc": "2026-11-21T17:26:43Z",
+  "total_found": 3,
+  "downloaded_pdfs": 2,
+  "papers": [
+    {
+      "id": "https://openalex.org/W2120293502",
+      "bibtex_key": "Blanchflower2004TheUnion",
+      "title": "The Union Wage Premium in the US and the UK",
+      "authors": [
+        "David G. Blanchflower",
+        "Alex Bryson"
+      ],
+      "first_author": "David G. Blanchflower",
+      "year": 2004,
+      "venue": "RePEc: Research Papers in Economics",
+      "doi": "",
+      "citations": 75,
+      "is_oa": true,
+      "pdf_url": "http://eprints.lse.ac.uk/19987/1/The_Union_Wage_Premium_in_the_US_and_the_UK.pdf",
+      "oa_url": "http://eprints.lse.ac.uk/19987/1/The_Union_Wage_Premium_in_the_US_and_the_UK.pdf",
+      "abstract": "This paper presents evidence of both counter-cyclical and secular decline in the union membership wage premiu m in\\nthe US and the UK over the last couple of decades. The premium has fallen for most groups of workers, the main\\nexception being public sector workers in the US. By the beginning of the 21st Century the premium remained\\nsubstantial in the US but there was no premium for many workers in the UK. Industry, state and occupation-level\\nanalyses for the US identify upward as well as downward movement in the premium characterized by regression to\\nthe mean. Using linked employer-employee data for Britain we show estimates of the membership premium tend to\\nbe upwardly biased where rich employer data are absent and that OLS estimates are higher than those obtained with propensity score matching.",
+      "downloaded_path": "data/literature/David_G_Blanchflower_2004_The_Union_Wage_Premium_in_the_.pdf"
+    },
+    {
+      "id": "https://openalex.org/W81616061",
+      "bibtex_key": "Vilares2013LaborUnions",
+      "title": "Labor unions, union density and the union wage premium",
+      "authors": [
+        "Hugo de Almeida Vilares",
+        "Pedro Portugal"
+      ],
+      "first_author": "Hugo de Almeida Vilares",
+      "year": 2013,
+      "venue": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+      "doi": "",
+      "citations": 15,
+      "is_oa": true,
+      "pdf_url": "https://repositorio-aberto.up.pt/bitstream/10216/147661/2/606024.pdf",
+      "oa_url": "https://repositorio-aberto.up.pt/bitstream/10216/147661/2/606024.pdf",
+      "abstract": "The infl uence of trade unions\u2019 activity in the Portuguese labor market is reviewed, resorting to the information provided by around 200 000 fi rms on the number of unionized workers. In particular, the membership determinants are studied; the workers\u2019 wage benefi t in more unionized fi rms is estimated; and the wages\u2019 compositional changes, due to different levels of fi rm\u2019s unionization, are revealed. As in other developed countries, Portugal has recorded a steady erosion of the union representation. For 2010, the estimate of the union density in the private sector of the economy is around 11 percent. The union presence is more important in sizeable fi rms, when the company\u2019s equity is public, and in industries sheltered from competition. The unionized workers benefi t from a substantial wage premium. In more unionized fi rms, this gap reaches levels above 30 percent, in contrast with non-unionized fi rms, with the same observed characteristics, that work in the same industry and region. 1. What do Unions do? A labor union can be characterized as \u201can association of workers who bargain collectively with their employer, regarding the terms and conditions [pecuniary and non-pecuniary] of employment\u201d (Farber, 2001). Differently, the labor unions are introduced as a coalition of employees which intend to negotiate with their employer over the share of economic rents. A critical dimension of the union activity portrays the organization as a vehicle for the workers to voice their grievances about the workplace (Hirschman, 1970). The mainstream economic theory accepts that labor unions resort to the bargaining process to pursue the maximization of their members\u2019 welfare. In a simplifi ed approach, the negotiation objectives may be abridged to the raise of wages (monopoly model) or of the workforce payroll (effi cient contracts model), which combines, as targets, employment and wages. * The authors are grateful for helpful comments and suggestions from Antonio Antunes, Antonio Rua, Carlos Robalo Marques, Fernando Martins, Francisco Dias, Hugo Reis, Joao Valle Azevedo, Jose Antonio Machado, Jose Varejao, Luis Fonseca, Nuno Alves, Pedro Raposo, Pedro Martins e Rafael Barbosa. As usual, this article also benefi ted from the computational magic of Lucena Vieira. The analyses, opinions and fi ndings of this article represent the views of the authors, which are not necessarily those of Banco de Portugal or the Eurosystem. Any errors and omissions are the sole responsibility of the authors. ** Banco de Portugal, Economics and Research Department. B A N C O D E P O R T U G A L | EC O N O M IC B U LL ET IN \u2022 W in te r 20 13 62 II Within this framework, the bargaining power of a labor union, which is essential in the defi nition of the market equilibrium, is outlined by the capability of the labor organizations to mobilize the workers, in order to infl ict economic losses to the fi rms, while upholding the inherent strike costs. A conventional approach to empirically outline the bargaining power of a labor union resides in determining its mobilizing capability, through the union density, and the amplitude of its infl uence, conferred by the legislative context, through the union coverage. 2. Why do workers unionize? The worker\u2019s decision to be unionized is settled by confronting the utility shift, which the consumption of that good provides, with the utility change resulting from the consumption of the most valued alternative good. Union membership requires, ordinarily, the payment of a fee, and entitles the worker to a bundle of benefi ts. In this strict perspective, the unionization good does not signifi cantly diverge from any other consumption good available. Conventionally, the benefi ts of unionized employees are partitioned into private and collective. For example, the reinforced employment protection, the grant of a wage premium, the improved workplace conditions, the availability of proper channels to present grievances without fear of dismissal or employer\u2019s confrontation, and the protection against arbitrary decisions of the employer are conventional examples of collective benefi ts. Differently, a greater investment in training and education, free legal advice, the provision of health insurance, and the access to benefi cial pension schemes or fi nancial loans are regularly offered as private benefi ts (Farber, 2001). There are benefi ts which are endorsed to every employee regardless of its union status. As an illustration, the existence of a unique human resource policy, which covers every employee, involving questions like job protection, workplace conditions or even the union wage premium is ordinary, and it is decisively infl uenced by the union presence. Contrarily, the free legal advice, provided by the labor organizations, is an exclusive right of the unionized workers. In this context, the union adhesion is frequently considered an imperfect club good, as an important share of its inherent benefi ts is extended to every worker independently of the status of its affi liation. This imperfection forges incentives to free-riding. This means that some employees prefer to not join a labor union, as they are capable to perk from a substantial share of the benefi ts of unionism, while they avoid the costs of affi liation. In their utility analysis, the exclusive benefi ts of the unionized workers do not compensate the intrinsic costs. From the perspective of the worker, the option to adhere to a labor union is the decision about the consumption of an imperfect club good. Henceforth is not rare the presence of free-riding activity eroding the union density. 3. How are wages bargained in Portugal? In the Portuguese labor market, collective bargaining is a core component of the wage determination. In the bargaining process, the Portuguese Constitution irrevocably attributes the worker representation\u2019s monopoly to labor unions (article 56o). In general, the collective agreements only oblige the unionized workers, the signatory fi rms, or those represented in the employers\u2019 federations. Surprisingly, there are no legal mechanisms to unfold the identity of the subscribing fi rms, when represented by employer\u2019s federations, and the subscribing workers. This conundrum is ordinarily solved by the Government which extends the coverage of the agreements to the entire sector using Portarias de Extensao.1 1 Martins (2013) and Guimaraes et al. (2013) provide suggestive evidence of the negative effects of the Regulations of Extension on the employment in the Portuguese Labor Market.",
+      "downloaded_path": "data/literature/Hugo_de_Almeida_Vila_2013_Labor_unions_union_density_and.pdf"
+    },
+    {
+      "id": "https://openalex.org/W2888387315",
+      "bibtex_key": "Ntlhola2018ADistributional",
+      "title": "A distributional analysis of union-wage effects in South Africa: Evidence from panel data",
+      "authors": [
+        "Mpho Anna. Ntlhola",
+        "Prudence Kwenda",
+        "Miracle Ntuli"
+      ],
+      "first_author": "Mpho Anna. Ntlhola",
+      "year": 2018,
+      "venue": "Development Southern Africa",
+      "doi": "https://doi.org/10.1080/0376835x.2018.1484700",
+      "citations": 10,
+      "is_oa": true,
+      "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/0376835X.2018.1484700?needAccess=true&role=button",
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/0376835X.2018.1484700?needAccess=true&role=button",
+      "abstract": "This paper examines whether individual workers\u2019 time-invariant unobservable characteristics influence estimates of the South African union wage premium across the length of the conditional wage distribution. It employs the 2001\u20137 South African Labour Force survey and a fixed effects quantile regression estimator. Results show a relatively large (small) wage premium at the bottom (top) of the conditional wage distribution when workers\u2019 time-invariant unobserved characteristics are ignored. Accounting for this set of factors substantially reduces the wage premium at all points of the distribution. In fact, the wage premium becomes somewhat constant across the conditional wage distribution, suggesting that unions in South Africa have little wage compressionary effects.",
+      "downloaded_path": null
+    }
+  ]
+}

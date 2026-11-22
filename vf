@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+# VeriFlow (vf) – thin wrapper that forwards commands to the Makefile
+# Allows calls like "vf init" or "vf estimate-r" while re‑using all existing Make recipes.
+
+set -euo pipefail
+
+if [[ $# -eq 0 ]]; then
+    echo "VeriFlow – available commands:"
+    make help
+    exit 0
+fi
+
+cmd=$1
+shift || true
+
+case "$cmd" in
+    init)           make init "$@" ;;
+    doctor)         make doctor "$@" ;;
+    setup)          make setup "$@" ;;
+    estimate)       make estimate "$@" ;;
+    estimate-r)     make estimate-r "$@" ;;
+    estimate-py)    make estimate-py SCRIPT="${1:-}" "${@:2}" ;;
+    figures)        make figures "$@" ;;
+    verify)         make verify "$@" ;;
+    publish)        make publish "$@" ;;
+    publish-pdf)    make publish-pdf "$@" ;;
+    slides)         make slides "$@" ;;
+    handoff)        make handoff "$@" ;;
+    zotero-setup)   make zotero-setup "$@" ;;
+    zotero-check)   make zotero-check "$@" ;;
+    zotero-local)   make zotero-local "$@" ;;
+    sync-zotero)    make sync-zotero "$@" ;;
+    lit-search)     make lit-search "$@" ;;
+    lit-review)     make lit-review "$@" ;;
+    *)
+        echo "❌ Unknown vf command: $cmd"
+        echo "Available commands: init doctor setup estimate estimate-r estimate-py figures verify publish publish-pdf slides handoff zotero-setup zotero-check zotero-local sync-zotero lit-search lit-review"
+        exit 1
+        ;;
+esac

@@ -1,0 +1,8 @@
+# R package requirements for the Agentic Research Kit
+# Install with: make install-R-deps
+
+tidyverse
+
+data.table
+
+# (Add other CRAN packages as needed)

@@ -1,0 +1,173 @@
+/* Executive & Academic Report Styling for WeasyPrint PDF Engine */
+
+@page {
+    size: letter;
+    margin: 25mm 22mm 25mm 22mm;
+    
+    @top-left {
+        content: "CONFIDENTIAL & PROPRIETARY — EMPIRICAL RESEARCH";
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 7.5pt;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        color: #94A3B8;
+    }
+
+    @top-right {
+        content: "AGENTIC RESEARCH DELIVERABLE";
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 7.5pt;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        color: #94A3B8;
+    }
+
+    @bottom-left {
+        content: "Audit Gate: Zero Hallucination Certified";
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 8pt;
+        color: #64748B;
+        font-style: italic;
+    }
+
+    @bottom-right {
+        content: "Page " counter(page) " of " counter(pages);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 8pt;
+        font-weight: 500;
+        color: #64748B;
+    }
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.6;
+    color: #1E293B;
+    background-color: #FFFFFF;
+}
+
+h1 {
+    font-size: 20pt;
+    font-weight: 800;
+    color: #0F172A;
+    margin-top: 0;
+    margin-bottom: 8pt;
+    padding-bottom: 6pt;
+    border-bottom: 2pt solid #1E3A8A;
+    letter-spacing: -0.02em;
+}
+
+h2 {
+    font-size: 14pt;
+    font-weight: 700;
+    color: #1E3A8A;
+    margin-top: 18pt;
+    margin-bottom: 6pt;
+    padding-bottom: 3pt;
+    border-bottom: 1pt solid #E2E8F0;
+}
+
+h3 {
+    font-size: 11.5pt;
+    font-weight: 600;
+    color: #334155;
+    margin-top: 14pt;
+    margin-bottom: 4pt;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 8pt;
+    text-align: justify;
+}
+
+strong {
+    color: #0F172A;
+    font-weight: 600;
+}
+
+em {
+    color: #334155;
+}
+
+blockquote {
+    margin: 12pt 0;
+    padding: 8pt 14pt;
+    background-color: #F8FAFC;
+    border-left: 3.5pt solid #2563EB;
+    border-radius: 0 4pt 4pt 0;
+    font-size: 10pt;
+    color: #334155;
+}
+
+blockquote p {
+    margin: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14pt 0;
+    font-size: 9.5pt;
+}
+
+thead th {
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+    font-weight: 600;
+    text-align: left;
+    padding: 7pt 10pt;
+    border: 1pt solid #1E3A8A;
+}
+
+tbody td {
+    padding: 6pt 10pt;
+    border: 1pt solid #E2E8F0;
+    color: #334155;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #F8FAFC;
+}
+
+code {
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: 9pt;
+    background-color: #F1F5F9;
+    color: #0F172A;
+    padding: 1.5pt 4pt;
+    border-radius: 3pt;
+    border: 1pt solid #E2E8F0;
+}
+
+pre {
+    background-color: #F8FAFC;
+    border: 1pt solid #E2E8F0;
+    border-radius: 4pt;
+    padding: 10pt;
+    font-size: 8.5pt;
+    line-height: 1.4;
+    overflow: hidden;
+}
+
+pre code {
+    background: none;
+    padding: 0;
+    border: none;
+}
+
+hr {
+    border: none;
+    border-top: 1pt solid #E2E8F0;
+    margin: 16pt 0;
+}
+
+img {
+    max-width: 95%;
+    height: auto;
+    display: block;
+    margin: 12pt auto;
+    border: 1pt solid #E2E8F0;
+    border-radius: 4pt;
+}

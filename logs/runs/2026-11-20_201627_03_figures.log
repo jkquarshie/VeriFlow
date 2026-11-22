@@ -1,0 +1,178 @@
+
+  ___  ____  ____  ____  ____ ®
+ /__    /   ____/   /   ____/      17.0
+___/   /   /___/   /   /___/       MP—Parallel Edition
+
+ Statistics and Data Science       Copyright 1985-2021 StataCorp LLC
+                                   StataCorp
+                                   4905 Lakeway Drive
+                                   College Station, Texas 77845 USA
+                                   800-STATA-PC        https://www.stata.com
+                                   979-696-4600        stata@stata.com
+
+Stata license: 25-user 2-core network perpetual
+Serial number: 501706338468
+  Licensed to: James Quarshie
+               Menorah Analytics
+
+Notes:
+      1. Stata is running in batch mode.
+      2. Unicode is supported; see help unicode_advice.
+      3. More than 2 billion observations are allowed; see help obs_advice.
+      4. Maximum number of variables is set to 5,000 but can be increased;
+          see help set_maxvar.
+
+. do "/Users/james/Library/CloudStorage/GoogleDrive-j4clear@gmail.com/My Drive/
+> 0001_ai_product/agentic-research-kit/src/stata/03_figures.do" 
+
+. * 03_figures.do — Figure Generation (Optional Step)
+. * Called by `make figures`, NOT by 00_master.do.
+. * Requires: data/processed/panel_clean.dta (produced by 01_clean_merge.do)
+. * Outputs:  outputs/figures/stata_coef_plot.png
+. *            outputs/figures/stata_wage_distribution.png
+. 
+. display as text "[STEP 3] Generating figures..."
+[STEP 3] Generating figures...
+
+. 
+. * ----------------------------------------------------------------
+. * 0. Setup — ensure output directory exists
+. * ----------------------------------------------------------------
+. capture mkdir "outputs/figures"
+
+. 
+. * ----------------------------------------------------------------
+. * 1. Load clean panel data
+. * ----------------------------------------------------------------
+. use "data/processed/panel_clean.dta", clear
+(National Longitudinal Survey of Young Women, 14-24 years old in 1968)
+
+. 
+. * ----------------------------------------------------------------
+. * 2. Re-run union wage regression to get estimates in memory
+. * ----------------------------------------------------------------
+. xtset idcode year
+
+Panel variable: idcode (unbalanced)
+ Time variable: year, 68 to 88, but with gaps
+         Delta: 1 unit
+
+. xtreg ln_wage union age tenure i.year, fe vce(cluster idcode)
+
+Fixed-effects (within) regression               Number of obs     =     19,010
+Group variable: idcode                          Number of groups  =      4,134
+
+R-squared:                                      Obs per group:
+     Within  = 0.1286                                         min =          1
+     Between = 0.1001                                         avg =        4.6
+     Overall = 0.0988                                         max =         12
+
+                                                F(14,4133)        =      90.82
+corr(u_i, Xb) = -0.0020                         Prob > F          =     0.0000
+
+                             (Std. err. adjusted for 4,134 clusters in idcode)
+------------------------------------------------------------------------------
+             |               Robust
+     ln_wage | Coefficient  std. err.      t    P>|t|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+       union |   .1004619   .0097021    10.35   0.000     .0814405    .1194833
+         age |   .0284622   .0113082     2.52   0.012     .0062921    .0506322
+      tenure |   .0172599   .0011655    14.81   0.000     .0149748     .019545
+             |
+        year |
+         71  |  -.0026178   .0156226    -0.17   0.867    -.0332466     .028011
+         72  |  -.0279381   .0256646    -1.09   0.276    -.0782545    .0223784
+         73  |  -.0572464   .0361399    -1.58   0.113       -.1281    .0136072
+         77  |  -.1423461   .0800072    -1.78   0.075    -.2992033     .014511
+         78  |  -.1338952   .0915179    -1.46   0.144    -.3133195     .045529
+         80  |  -.2062136   .1136819    -1.81   0.070    -.4290913    .0166642
+         82  |  -.2498414    .136438    -1.83   0.067    -.5173333    .0176505
+         83  |  -.2555036    .147412    -1.73   0.083    -.5445104    .0335032
+         85  |  -.2785718   .1698393    -1.64   0.101    -.6115482    .0544046
+         87  |  -.3163091   .1927575    -1.64   0.101    -.6942176    .0615994
+         88  |  -.3296217    .207661    -1.59   0.113     -.736749    .0775056
+             |
+       _cons |   .9690487   .2375229     4.08   0.000      .503376    1.434722
+-------------+----------------------------------------------------------------
+     sigma_u |  .41058363
+     sigma_e |  .25620187
+         rho |  .71975122   (fraction of variance due to u_i)
+------------------------------------------------------------------------------
+
+. 
+. * ----------------------------------------------------------------
+. * 3. Coefficient plot — prefer coefplot, fall back to manual twoway
+. * ----------------------------------------------------------------
+. 
+. * Attempt 1: coefplot (SSC package)
+. capture {
+
+. 
+. * Attempt 2: manual twoway scatter fallback if coefplot not available
+. if _rc != 0 | "`coefplot_ok'" == "" {
+.     display as text "  [INFO] coefplot not found — using manual twoway fallba
+> ck."
+  [INFO] coefplot not found — using manual twoway fallback.
+. 
+.     * Extract coefficients and CIs for key regressors
+.     local vars "union age tenure"
+.     local n_vars : word count `vars'
+. 
+.     * Store results in a temp dataset
+.     preserve
+.         clear
+.         local nrow = `n_vars'
+.         set obs `nrow'
+Number of observations (_N) was 0, now 3.
+.         gen str20 varname  = ""
+(3 missing values generated)
+.         gen double coef    = .
+(3 missing values generated)
+.         gen double ci_lo   = .
+(3 missing values generated)
+.         gen double ci_hi   = .
+(3 missing values generated)
+.         gen int    ypos    = .
+(3 missing values generated)
+. 
+.         local i = 1
+.         foreach v of local vars {
+  2.             quietly replace varname = "`v'"          in `i'
+  3.             quietly replace coef    = _b[`v']        in `i'
+  4.             quietly replace ci_lo   = _b[`v'] - 1.96 * _se[`v'] in `i'
+  5.             quietly replace ci_hi   = _b[`v'] + 1.96 * _se[`v'] in `i'
+  6.             quietly replace ypos    = `i'            in `i'
+  7.             local ++i
+  8.         }
+. 
+.         label define ylbl 1 "union" 2 "age" 3 "tenure", replace
+.         label values ypos ylbl
+. 
+.         twoway ///
+>             (rcap ci_lo ci_hi ypos, horizontal lcolor(navy) lwidth(medthick))
+>  ///
+>             (scatter ypos coef, msymbol(D) mcolor(navy) msize(medium)) ///
+>             , ///
+>             xline(0, lcolor(gs8) lpattern(dash)) ///
+>             bgcolor(white) ///
+>             plotregion(fcolor(white) lcolor(none)) ///
+>             graphregion(fcolor(white) lcolor(none)) ///
+>             ylabel(1 "union" 2 "age" 3 "tenure", angle(0) labsize(medsmall)) 
+> ///
+>             ytitle("") ///
+>             xtitle("Coefficient estimate (95% CI)", size(medsmall)) ///
+>             title("Union Wage Premium: FE Regression Coefficients", ///
+>                   size(medlarge) margin(b=3)) ///
+>             note("Clustered SE by individual. Year FEs included but suppresse
+> d.", ///
+>                  size(vsmall)) ///
+>             legend(off) ///
+>             grid(none)
+option grid() not allowed
+r(198);
+.     restore
+. }
+r(198);
+
+end of do-file
+r(198);

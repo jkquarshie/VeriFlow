@@ -1,0 +1,6 @@
+metric_key,value,type,decimals,unit,source
+sample_size_total,19010,int,0,raw,02_estimations.do:L17
+unique_individuals,4134,int,0,raw,02_estimations.do:L18
+union_premium_coef,.1004618978575868,float,4,raw,02_estimations.do:L19
+union_premium_se,.0097021435393537,float,4,raw,02_estimations.do:L20
+union_premium_pvalue,8.00158008020e-25,float,4,raw,02_estimations.do:L21

@@ -1,0 +1,7 @@
+# Optional enhancements for Agentic Research Kit
+# - weasyprint: compile clean PDFs directly from Markdown/HTML without LaTeX
+# - openpyxl: read and write Excel (.xlsx) survey datasets
+# - pyarrow: fast columnar parquet data manipulation
+weasyprint>=60.0
+openpyxl>=3.1.0
+pyarrow>=14.0.0

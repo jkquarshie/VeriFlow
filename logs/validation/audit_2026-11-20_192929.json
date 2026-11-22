@@ -1,0 +1,19 @@
+{
+  "timestamp_utc": "2026-11-20T19:29:29Z",
+  "status": "PASSED",
+  "inputs": {
+    "draft_report": "outputs/reports/draft_report.md",
+    "draft_sha256": "9c0eef52ad38574c7daed7e4368ba9462adcd2589bfbed7001f957f0b741fe8c",
+    "ground_truth": "outputs/metrics/ground_truth.json",
+    "ground_truth_sha256": "c792fbbc059548729fd356bb0e4e2714b22f7bdc0c3cc9c8d34d96251d191657",
+    "zotero_index": "config/zotero_collections.json"
+  },
+  "summary": {
+    "metric_tags_checked": 5,
+    "citations_checked": 0,
+    "errors_count": 0,
+    "warnings_count": 0
+  },
+  "errors": [],
+  "warnings": []
+}

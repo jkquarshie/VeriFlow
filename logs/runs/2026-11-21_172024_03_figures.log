@@ -1,0 +1,185 @@
+
+  ___  ____  ____  ____  ____ ®
+ /__    /   ____/   /   ____/      17.0
+___/   /   /___/   /   /___/       MP—Parallel Edition
+
+ Statistics and Data Science       Copyright 1985-2021 StataCorp LLC
+                                   StataCorp
+                                   4905 Lakeway Drive
+                                   College Station, Texas 77845 USA
+                                   800-STATA-PC        https://www.stata.com
+                                   979-696-4600        stata@stata.com
+
+Stata license: 25-user 2-core network perpetual
+Serial number: 501706338468
+  Licensed to: James Quarshie
+               Menorah Analytics
+
+Notes:
+      1. Stata is running in batch mode.
+      2. Unicode is supported; see help unicode_advice.
+      3. More than 2 billion observations are allowed; see help obs_advice.
+      4. Maximum number of variables is set to 5,000 but can be increased;
+          see help set_maxvar.
+
+. do "/Users/james/Library/CloudStorage/GoogleDrive-j4clear@gmail.com/My Drive/
+> 0001_ai_product/agentic-research-kit/src/stata/03_figures.do" 
+
+. * 03_figures.do — Figure Generation (Optional Step)
+. * Called by `make figures`, NOT by 00_master.do.
+. * Requires: data/processed/panel_clean.dta (produced by 01_clean_merge.do)
+. * Outputs:  outputs/figures/stata_coef_plot.png
+. *            outputs/figures/stata_wage_distribution.png
+. 
+. display as text "[STEP 3] Generating figures..."
+[STEP 3] Generating figures...
+
+. 
+. * ----------------------------------------------------------------
+. * 0. Setup — ensure output directory exists
+. * ----------------------------------------------------------------
+. capture mkdir "outputs/figures"
+
+. 
+. * ----------------------------------------------------------------
+. * 1. Load clean panel data
+. * ----------------------------------------------------------------
+. use "data/processed/panel_clean.dta", clear
+(National Longitudinal Survey of Young Women, 14-24 years old in 1968)
+
+. 
+. * ----------------------------------------------------------------
+. * 2. Re-run union wage regression to get estimates in memory
+. * ----------------------------------------------------------------
+. xtset idcode year
+
+Panel variable: idcode (unbalanced)
+ Time variable: year, 68 to 88, but with gaps
+         Delta: 1 unit
+
+. quietly xtreg ln_wage union age tenure i.year, fe vce(cluster idcode)
+
+. 
+. * ----------------------------------------------------------------
+. * 3. Coefficient plot — manual twoway scatter with error bars
+. * ----------------------------------------------------------------
+. preserve
+
+.     clear
+
+.     set obs 3
+Number of observations (_N) was 0, now 3.
+
+.     gen str20 varname  = ""
+(3 missing values generated)
+
+.     gen double coef    = .
+(3 missing values generated)
+
+.     gen double ci_lo   = .
+(3 missing values generated)
+
+.     gen double ci_hi   = .
+(3 missing values generated)
+
+.     gen int    ypos    = _n
+
+. 
+.     quietly replace varname = "Union"  in 1
+
+.     quietly replace coef    = _b[union] in 1
+
+.     quietly replace ci_lo   = _b[union] - 1.96 * _se[union] in 1
+
+.     quietly replace ci_hi   = _b[union] + 1.96 * _se[union] in 1
+
+. 
+.     quietly replace varname = "Age"    in 2
+
+.     quietly replace coef    = _b[age]   in 2
+
+.     quietly replace ci_lo   = _b[age] - 1.96 * _se[age] in 2
+
+.     quietly replace ci_hi   = _b[age] + 1.96 * _se[age] in 2
+
+. 
+.     quietly replace varname = "Tenure" in 3
+
+.     quietly replace coef    = _b[tenure] in 3
+
+.     quietly replace ci_lo   = _b[tenure] - 1.96 * _se[tenure] in 3
+
+.     quietly replace ci_hi   = _b[tenure] + 1.96 * _se[tenure] in 3
+
+. 
+.     twoway ///
+>         (rcap ci_lo ci_hi ypos, horizontal lcolor(navy) lwidth(medthick)) ///
+>         (scatter ypos coef, msymbol(D) mcolor(navy) msize(medium)) ///
+>         , ///
+>         xline(0, lcolor(gs8) lpattern(dash)) ///
+>         bgcolor(white) ///
+>         plotregion(fcolor(white) lcolor(none)) ///
+>         graphregion(fcolor(white) lcolor(none)) ///
+>         ylabel(1 "Union Coverage" 2 "Age" 3 "Job Tenure", angle(0) labsize(me
+> dsmall) nogrid) ///
+>         ytitle("") ///
+>         xtitle("Point Estimate (95% CI)", size(medsmall)) ///
+>         title("Two-Way Fixed Effects: Key Predictors of Real Wage", size(medl
+> arge) margin(b=3)) ///
+>         note("Robust standard errors clustered at individual worker level. Ye
+> ar FEs suppressed.", size(vsmall)) ///
+>         legend(off)
+
+. 
+.     graph export "outputs/figures/stata_coef_plot.png", replace width(1200)
+file outputs/figures/stata_coef_plot.png written in PNG format
+
+.     display as text "  [OK] stata_coef_plot.png exported."
+  [OK] stata_coef_plot.png exported.
+
+. restore
+
+. 
+. * ----------------------------------------------------------------
+. * 4. Wage distribution histogram by union status
+. * ----------------------------------------------------------------
+. use "data/processed/panel_clean.dta", clear
+(National Longitudinal Survey of Young Women, 14-24 years old in 1968)
+
+. 
+. twoway ///
+>     (histogram ln_wage if union == 0, ///
+>         fcolor(navy%40) lcolor(navy%70) lwidth(vthin) ///
+>         fraction start(-1) width(0.1)) ///
+>     (histogram ln_wage if union == 1, ///
+>         fcolor(maroon%40) lcolor(maroon%70) lwidth(vthin) ///
+>         fraction start(-1) width(0.1)) ///
+>     , ///
+>     bgcolor(white) ///
+>     plotregion(fcolor(white) lcolor(none)) ///
+>     graphregion(fcolor(white) lcolor(none)) ///
+>     xtitle("Log Hourly Wage (ln_wage)", size(medsmall)) ///
+>     ytitle("Density", size(medsmall)) ///
+>     title("Wage Distribution by Union Membership Status", size(medlarge) marg
+> in(b=3)) ///
+>     legend(order(1 "Non-Union Workers" 2 "Union Covered Workers") ///
+>            position(1) ring(0) cols(1) ///
+>            region(lcolor(none)) size(medsmall))
+
+. 
+. graph export "outputs/figures/stata_wage_distribution.png", replace width(120
+> 0)
+file outputs/figures/stata_wage_distribution.png written in PNG format
+
+. display as text "  [OK] stata_wage_distribution.png exported."
+  [OK] stata_wage_distribution.png exported.
+
+. 
+. * ----------------------------------------------------------------
+. * 5. Done
+. * ----------------------------------------------------------------
+. display as text "[STEP 3] Figures generated successfully."
+[STEP 3] Figures generated successfully.
+
+. 
+end of do-file

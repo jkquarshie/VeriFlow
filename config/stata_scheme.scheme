@@ -1,0 +1,4 @@
+# Placeholder Stata scheme file for publication-quality figures
+# Users can replace this with any custom .scheme file installed in Stata.
+# Example: "set scheme my_pretty_scheme" in a Stata do-file.
+# The Makefile will copy this file to the working directory if needed.

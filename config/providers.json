@@ -1,0 +1,65 @@
+{
+  "active_provider": "deepinfra",
+  "budget_guardrails": {
+    "max_cost_per_session_usd": 1.50,
+    "max_tokens_per_turn": 16384,
+    "warn_at_session_spend_usd": 1.00,
+    "hard_stop_on_budget_exceeded": true
+  },
+  "providers": {
+    "deepinfra": {
+      "base_url": "https://api.deepinfra.com/v1/openai",
+      "api_key_env": "DEEPINFRA_API_KEY",
+      "compatibility": "openai",
+      "models": {
+        "agentic_coding": {
+          "id": "Qwen/Qwen2.5-Coder-32B-Instruct",
+          "context_window": 32768,
+          "temperature": 0.1,
+          "input_cost_per_1m_usd": 0.07,
+          "output_cost_per_1m_usd": 0.16,
+          "use_for": ["stata_scripts", "python_bridges", "debugging", "makefile"]
+        },
+        "reasoning_and_synthesis": {
+          "id": "deepseek-ai/DeepSeek-V3-0324",
+          "context_window": 65536,
+          "temperature": 0.2,
+          "input_cost_per_1m_usd": 0.27,
+          "output_cost_per_1m_usd": 0.88,
+          "use_for": ["literature_extraction", "report_drafting", "validation_fixes"]
+        },
+        "fast_triage": {
+          "id": "meta-llama/Llama-3.3-70B-Instruct",
+          "context_window": 32768,
+          "temperature": 0.1,
+          "input_cost_per_1m_usd": 0.23,
+          "output_cost_per_1m_usd": 0.40,
+          "use_for": ["log_parsing", "handoff_updates", "metadata_tagging"]
+        }
+      }
+    },
+    "fallback_frontier": {
+      "base_url": "https://api.anthropic.com/v1",
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "enabled": false,
+      "notes": "Enable only for complex multi-file architectural refactoring if DeepInfra models stall."
+    }
+  },
+  "cli_mappings": {
+    "opencode": {
+      "provider_name": "deepinfra",
+      "default_model": "deepseek-ai/DeepSeek-V3-0324",
+      "small_model": "meta-llama/Llama-3.3-70B-Instruct"
+    },
+    "codex_cli": {
+      "OPENAI_BASE_URL": "https://api.deepinfra.com/v1/openai",
+      "OPENAI_API_KEY_ENV": "DEEPINFRA_API_KEY",
+      "model": "Qwen/Qwen2.5-Coder-32B-Instruct"
+    },
+    "claude_code_router": {
+      "ANTHROPIC_BASE_URL": "https://api.deepinfra.com/v1/anthropic",
+      "ANTHROPIC_AUTH_TOKEN_ENV": "DEEPINFRA_API_KEY",
+      "model": "deepseek-ai/DeepSeek-V3-0324"
+    }
+  }
+}

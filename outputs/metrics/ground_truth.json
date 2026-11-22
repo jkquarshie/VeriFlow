@@ -1,0 +1,50 @@
+{
+  "sample_size_total": {
+    "value": 19010,
+    "type": "int",
+    "unit": "raw",
+    "source": "02_estimations.do:L17",
+    "updated_utc": "2026-11-22T13:15:21Z",
+    "decimals": 0
+  },
+  "unique_individuals": {
+    "value": 4134,
+    "type": "int",
+    "unit": "raw",
+    "source": "02_estimations.do:L18",
+    "updated_utc": "2026-11-22T13:15:21Z",
+    "decimals": 0
+  },
+  "union_premium_coef": {
+    "value": 0.1004618978575868,
+    "type": "float",
+    "unit": "raw",
+    "source": "02_estimations.do:L19",
+    "updated_utc": "2026-11-22T13:15:21Z",
+    "decimals": 4
+  },
+  "union_premium_se": {
+    "value": 0.0097021435393537,
+    "type": "float",
+    "unit": "raw",
+    "source": "02_estimations.do:L20",
+    "updated_utc": "2026-11-22T13:15:21Z",
+    "decimals": 4
+  },
+  "union_premium_pvalue": {
+    "value": 8.0015800802e-25,
+    "type": "float",
+    "unit": "raw",
+    "source": "02_estimations.do:L21",
+    "updated_utc": "2026-11-22T13:15:21Z",
+    "decimals": 4
+  },
+  "mean_log_wage": {
+    "value": 1.6749072074890137,
+    "type": "float",
+    "unit": "raw",
+    "source": "example_model.py:L16",
+    "updated_utc": "2026-11-20T20:17:44Z",
+    "decimals": 4
+  }
+}

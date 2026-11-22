@@ -1,0 +1,4 @@
+metric_key,value,type,decimals,unit,source
+sample_size_total,28534,int,0,raw,example_model.py:L14
+unique_individuals,4711,int,0,raw,example_model.py:L15
+mean_log_wage,1.6749072074890137,float,4,raw,example_model.py:L16

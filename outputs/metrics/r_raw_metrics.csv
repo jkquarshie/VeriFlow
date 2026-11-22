@@ -1,0 +1,6 @@
+"metric_key","metric_value","type","decimals","unit","source"
+"sample_size_total",19010,"int",0,"raw","02_estimations.R:L35"
+"unique_individuals",4134,"int",0,"raw","02_estimations.R:L36"
+"union_premium_coef",0.100461897857583,"float",4,"raw","02_estimations.R:L60"
+"union_premium_se",0.00970188816266302,"float",4,"raw","02_estimations.R:L61"
+"union_premium_pvalue",0,"float",4,"raw","02_estimations.R:L65"

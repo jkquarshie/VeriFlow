@@ -1,0 +1,2435 @@
+{
+  "synced_utc": "2026-11-21T17:07:02Z",
+  "sync_mode": "local_sqlite",
+  "database_path": "/Users/james/Zotero/zotero.sqlite",
+  "collection_filter": "Non-Farm Income",
+  "total_items": 144,
+  "items": {
+    "newman2020shocks": {
+      "zotero_key": "BFGDZJUX",
+      "item_type": "journalArticle",
+      "title": "Shocks and agricultural investment decisions",
+      "authors": [
+        "Newman, Carol",
+        "Tarp, Finn"
+      ],
+      "year": "2020",
+      "publication": "Food Policy",
+      "doi": "10.1016/j.foodpol.2019.101810",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0306919219306323",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "alloush2024definition": {
+      "zotero_key": "VFUKTXZM",
+      "item_type": "journalArticle",
+      "title": "On the Definition and Estimation of Economic Resilience using Counterfactuals",
+      "authors": [
+        "Alloush, Mo",
+        "Carter, Michael"
+      ],
+      "year": "2024",
+      "publication": "NBER Working Papers",
+      "doi": "",
+      "url": "https://ideas.repec.org//p/nbr/nberwo/33290.html",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "haggblade2002strategies": {
+      "zotero_key": "4CZN5F55",
+      "item_type": "journalArticle",
+      "title": "Strategies for stimulating poverty-alleviating growth in the rural nonfarm economy in developing countries",
+      "authors": [
+        "Haggblade, Steven",
+        "Hazell, Peter BR",
+        "Reardon, Thomas"
+      ],
+      "year": "2002",
+      "publication": "World Bank",
+      "doi": "",
+      "url": "https://cgspace.cgiar.org/items/b7d07850-8496-4961-830b-dd12659b1003",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "vigan2020financial": {
+      "zotero_key": "UUDX2VEF",
+      "item_type": "journalArticle",
+      "title": "Financial decisions and risk management of low-income households in disaster-prone areas: Evidence from the portfolios of Ethiopian farmers",
+      "authors": [
+        "Vigan\u00f2, Laura",
+        "Castellani, Davide"
+      ],
+      "year": "2020",
+      "publication": "International Journal of Disaster Risk Reduction",
+      "doi": "10.1016/j.ijdrr.2020.101475",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2212420919311410",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "vigan2020financiala": {
+      "zotero_key": "WXC6CRCA",
+      "item_type": "journalArticle",
+      "title": "Financial decisions and risk management of low-income households in disaster-prone areas: Evidence from the portfolios of Ethiopian farmers",
+      "authors": [
+        "Vigan\u00f2, Laura",
+        "Castellani, Davide"
+      ],
+      "year": "2020",
+      "publication": "International Journal of Disaster Risk Reduction",
+      "doi": "10.1016/j.ijdrr.2020.101475",
+      "url": "https://sci-hub.africa/10.1016/j.ijdrr.2020.101475",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "paut2019reducing": {
+      "zotero_key": "M2E2UUX4",
+      "item_type": "journalArticle",
+      "title": "Reducing risk through crop diversification: An application of portfolio theory to diversified horticultural systems",
+      "authors": [
+        "Paut, Rapha\u00ebl",
+        "Sabatier, Rodolphe",
+        "Tchamitchian, Marc"
+      ],
+      "year": "2019",
+      "publication": "Agricultural Systems",
+      "doi": "10.1016/j.agsy.2018.11.002",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308521X18306802",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "paut2019reducinga": {
+      "zotero_key": "GU2MRBXB",
+      "item_type": "journalArticle",
+      "title": "Reducing risk through crop diversification: An application of portfolio theory to diversified horticultural systems",
+      "authors": [
+        "Paut, Rapha\u00ebl",
+        "Sabatier, Rodolphe",
+        "Tchamitchian, Marc"
+      ],
+      "year": "2019",
+      "publication": "Agricultural Systems",
+      "doi": "10.1016/j.agsy.2018.11.002",
+      "url": "https://sci-hub.africa/10.1016/j.agsy.2018.11.002",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "dimova2010is": {
+      "zotero_key": "3NHFNMEQ",
+      "item_type": "journalArticle",
+      "title": "Is household income diversification a means of survival or a means of accumulation? Panel data evidence from Tanzania",
+      "authors": [
+        "Dimova, Ralitza D.",
+        "Sen, Kunal"
+      ],
+      "year": "2010",
+      "publication": "Panel Data Evidence from Tanzania (April 6, 2010)",
+      "doi": "",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1688433",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "ansah2019resilience": {
+      "zotero_key": "A6Q57P4P",
+      "item_type": "journalArticle",
+      "title": "Resilience and household food security: a review of concepts, methodological approaches and empirical evidence",
+      "authors": [
+        "Ansah, Isaac Gershon Kodwo",
+        "Gardebroek, Cornelis",
+        "Ihle, Rico"
+      ],
+      "year": "2019",
+      "publication": "Food Security",
+      "doi": "10.1007/s12571-019-00968-1",
+      "url": "https://doi.org/10.1007/s12571-019-00968-1",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "lange2021livestock": {
+      "zotero_key": "RKIYFI8P",
+      "item_type": "journalArticle",
+      "title": "Livestock as a Buffer Stock in Poorly Integrated Markets",
+      "authors": [
+        "Lange, Simon",
+        "Reimers, Malte"
+      ],
+      "year": "2021",
+      "publication": "Economic Development and Cultural Change",
+      "doi": "10.1086/703081",
+      "url": "https://sci-hub.africa/10.1086/703081",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "lange2021livestocka": {
+      "zotero_key": "TP4NV2EB",
+      "item_type": "journalArticle",
+      "title": "Livestock as a Buffer Stock in Poorly Integrated Markets",
+      "authors": [
+        "Lange, Simon",
+        "Reimers, Malte"
+      ],
+      "year": "2021",
+      "publication": "Economic Development and Cultural Change",
+      "doi": "10.1086/703081",
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/703081",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "losch2012structural": {
+      "zotero_key": "37KAI3EJ",
+      "item_type": "book",
+      "title": "Structural transformation and rural change revisited: challenges for late developing countries in a globalizing world",
+      "authors": [
+        "Losch, Bruno",
+        "Fr\u00e9guin-Gresh, Sandrine",
+        "White, Eric Thomas"
+      ],
+      "year": "2012",
+      "publication": "World Bank Publications",
+      "doi": "",
+      "url": "https://books.google.com/books?hl=en&lr=&id=GfvAwtTenE0C&oi=fnd&pg=PR9&dq=Losch,+B.,+Fr%C3%A9guin-Gresh,+S.,+%26+White,+E.+T.+(2012).+Structural+transformation+and+rural+change+revisited:+Challenges+for+late+developing+countries+in+a+globalizing+world.+World+Bank.&ots=ryS5PpGJyN&sig=HWdTbxMc3YM38AhEFR5-BNO4-f0",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "dimova2010isa": {
+      "zotero_key": "9372MNTW",
+      "item_type": "journalArticle",
+      "title": "Is household income diversification a means of survival or a means of accumulation? Panel data evidence from Tanzania",
+      "authors": [
+        "Dimova, Ralitza",
+        "Sen, Kunal"
+      ],
+      "year": "2010",
+      "publication": "Global Development Institute Working Paper Series",
+      "doi": "",
+      "url": "https://ideas.repec.org//p/bwp/bwppap/12210.html",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "mahama2021impact": {
+      "zotero_key": "UEW6QZKE",
+      "item_type": "journalArticle",
+      "title": "Impact of household livelihood diversification on welfare in Ghana",
+      "authors": [
+        "Mahama, Tiah Abdul-Kabiru",
+        "Nkegbe, Paul Kwame"
+      ],
+      "year": "2021",
+      "publication": "Scientific African",
+      "doi": "10.1016/j.sciaf.2021.e00858",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2468227621001629",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "senadza2018nonfarm": {
+      "zotero_key": "YS4SVI8V",
+      "item_type": "journalArticle",
+      "title": "Nonfarm diversification and the well-being of rural farm households in developing countries: Evidence from Ghana using new dataset",
+      "authors": [
+        "Senadza, Bernardin",
+        "Nketiah-Amponsah, Edward",
+        "Ampaw, Samuel"
+      ],
+      "year": "2018",
+      "publication": "Review of Economics",
+      "doi": "10.1515/roe-2018-0002",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/roe-2018-0002/html",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "aweke2023determinants": {
+      "zotero_key": "925VGHQ3",
+      "item_type": "journalArticle",
+      "title": "Determinants of Household Choice of Livelihood Diversification Strategies in Selected Drought Prone Areas of the Southern Nations Nationalities and Peoples\u2019 Region, Ethiopia",
+      "authors": [
+        "Aweke, Aschalew",
+        "Tefera, Tewodros",
+        "Gezahegn, Muluken",
+        "Sileshi, Million"
+      ],
+      "year": "2023",
+      "publication": "Agricultural Sciences",
+      "doi": "10.4236/as.2023.1410090",
+      "url": "https://www.scirp.org/journal/paperinformation?paperid=128473",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "nielsen2013quantifying": {
+      "zotero_key": "NAAB3GVB",
+      "item_type": "journalArticle",
+      "title": "Quantifying rural livelihood strategies in developing countries using an activity choice approach",
+      "authors": [
+        "Nielsen, \u00d8ystein Juul",
+        "Rayamajhi, Santosh",
+        "Uberhuaga, Patricia",
+        "Meilby, Henrik",
+        "Smith-Hall, Carsten"
+      ],
+      "year": "2013",
+      "publication": "Agricultural Economics",
+      "doi": "10.1111/j.1574-0862.2012.00632.x",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1574-0862.2012.00632.x",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "alderman1992do": {
+      "zotero_key": "TZYPVSC8",
+      "item_type": "journalArticle",
+      "title": "Do the poor insure?: a synthesis of the literature on risk and consumption in developing countries",
+      "authors": [
+        "Alderman, Harold",
+        "Paxson, Christina H."
+      ],
+      "year": "1992",
+      "publication": "World Bank Publications",
+      "doi": "",
+      "url": "https://books.google.com/books?hl=en&lr=&id=VgFbgHzUMp8C&oi=fnd&pg=PA14&dq=Do+the+poor+insure%3F+A+synthesis+of+the+literature+on+risk+and+consumption+in+developing+countries+(Policy+Research+Working+Paper+No.+1008).+World+Bank.&ots=GGJN1B-3Mu&sig=XCl9izU6K9rh4Rmkg8cqkH5ho78",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "ansah2021shock": {
+      "zotero_key": "VJ9GL33Q",
+      "item_type": "journalArticle",
+      "title": "Shock interactions, coping strategy choices and household food security",
+      "authors": [
+        "Ansah, Isaac Gershon Kodwo",
+        "Gardebroek, Cornelis",
+        "Ihle, Rico"
+      ],
+      "year": "2021",
+      "publication": "Climate and Development",
+      "doi": "10.1080/17565529.2020.1785832",
+      "url": "https://doi.org/10.1080/17565529.2020.1785832",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "asfaw2019heterogeneous": {
+      "zotero_key": "6PQBNMN2",
+      "item_type": "journalArticle",
+      "title": "Heterogeneous impact of livelihood diversification on household welfare: Cross-country evidence from Sub-Saharan Africa",
+      "authors": [
+        "Asfaw, Solomon",
+        "Scognamillo, Antonio",
+        "Caprera, Gloria Di",
+        "Sitko, Nicholas",
+        "Ignaciuk, Adriana"
+      ],
+      "year": "2019",
+      "publication": "World Development",
+      "doi": "10.1016/j.worlddev.2019.01.017",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305750X19300233",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "asravor2018livelihood": {
+      "zotero_key": "UTJWUDZS",
+      "item_type": "journalArticle",
+      "title": "Livelihood Diversification Strategies to Climate Change among Smallholder Farmers in Northern Ghana",
+      "authors": [
+        "Asravor, Richard Kofi"
+      ],
+      "year": "2018",
+      "publication": "Journal of International Development",
+      "doi": "10.1002/jid.3330",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/jid.3330",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "barrett2013understanding": {
+      "zotero_key": "6KSC3S5B",
+      "item_type": "book",
+      "title": "Understanding and reducing persistent poverty in Africa",
+      "authors": [
+        "Barrett, Christopher B.",
+        "Little, Peter",
+        "Carter, Michael"
+      ],
+      "year": "2013",
+      "publication": "Routledge",
+      "doi": "",
+      "url": "https://books.google.com/books?hl=en&lr=&id=PdaMAQAAQBAJ&oi=fnd&pg=PP1&dq=+Understanding+and+reducing+persistent+poverty+in+Africa.+Routledge.&ots=R6nYlIrARd&sig=H1EMxhUOEflTG-jlRoshaUo3EEs",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "barrett2006understanding": {
+      "zotero_key": "UEJKYYDS",
+      "item_type": "journalArticle",
+      "title": "Understanding and reducing persistent poverty in Africa: Introduction to a special issue",
+      "authors": [
+        "Barrett, Christopher B.",
+        "Carter, Michael R.",
+        "Little, Peter D."
+      ],
+      "year": "2006",
+      "publication": "Journal of Development Studies",
+      "doi": "10.1080/00220380500404587",
+      "url": "http://www.tandfonline.com/doi/abs/10.1080/00220380500404587",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "carter2007poverty": {
+      "zotero_key": "L63ANT58",
+      "item_type": "journalArticle",
+      "title": "Poverty Traps and Natural Disasters in Ethiopia and Honduras",
+      "authors": [
+        "Carter, Michael R.",
+        "Little, Peter D.",
+        "Mogues, Tewodaj",
+        "Negatu, Workneh"
+      ],
+      "year": "2007",
+      "publication": "World Development",
+      "doi": "10.1016/j.worlddev.2006.09.010",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305750X07000149",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "ampaw2019nonfarm": {
+      "zotero_key": "VZRTN6JH",
+      "item_type": "journalArticle",
+      "title": "Nonfarm enterprise participation and healthcare expenditure among farm households in rural Ghana",
+      "authors": [
+        "Ampaw, Samuel",
+        "Nketiah-Amponsah, Edward",
+        "Owoo, Nkechi Srodah",
+        "Senadza, Bernardin"
+      ],
+      "year": "2019",
+      "publication": "International Journal of Social Economics",
+      "doi": "10.1108/IJSE-06-2017-0248",
+      "url": "http://www.emerald.com/ijse/article/46/1/18-30/157358",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "akobeng2017safety": {
+      "zotero_key": "3XILP9GE",
+      "item_type": "journalArticle",
+      "title": "Safety net for agriculture: effect of idiosyncratic income shock on remittance payments",
+      "authors": [
+        "Akobeng, Eric"
+      ],
+      "year": "2017",
+      "publication": "International Journal of Social Economics",
+      "doi": "10.1108/IJSE-12-2014-0271",
+      "url": "https://doi.org/10.1108/IJSE-12-2014-0271",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "dfid1999sustainable": {
+      "zotero_key": "AP3QJFHF",
+      "item_type": "journalArticle",
+      "title": "Sustainable livelihoods guidance sheets",
+      "authors": [
+        "DfID, U. K."
+      ],
+      "year": "1999",
+      "publication": "London: DFID",
+      "doi": "",
+      "url": "",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "lange2021livestockb": {
+      "zotero_key": "LMXFXC4T",
+      "item_type": "journalArticle",
+      "title": "Livestock as a Buffer Stock in Poorly Integrated Markets",
+      "authors": [
+        "Lange, Simon",
+        "Reimers, Malte"
+      ],
+      "year": "2021",
+      "publication": "Economic Development and Cultural Change",
+      "doi": "10.1086/703081",
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/703081",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "hansen2000sample": {
+      "zotero_key": "ZTBKMATZ",
+      "item_type": "journalArticle",
+      "title": "Sample Splitting and Threshold Estimation",
+      "authors": [
+        "Hansen, Bruce E."
+      ],
+      "year": "2000",
+      "publication": "Econometrica",
+      "doi": "10.1111/1468-0262.00124",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-0262.00124",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "upton2016food": {
+      "zotero_key": "J3ULVYEN",
+      "item_type": "journalArticle",
+      "title": "Food security as resilience: reconciling definition and measurement",
+      "authors": [
+        "Upton, Joanna B.",
+        "Ciss\u00e9, Jennifer Denno",
+        "Barrett, Christopher B."
+      ],
+      "year": "2016",
+      "publication": "Agricultural Economics",
+      "doi": "10.1111/agec.12305",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/agec.12305",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "koomson2017financial": {
+      "zotero_key": "3GWXXRMZ",
+      "item_type": "journalArticle",
+      "title": "Financial Inclusion and Growth of Non-Farm Enterprises in Ghana",
+      "authors": [
+        "Koomson, Isaac",
+        "Ibrahim, Muazu"
+      ],
+      "year": "2017",
+      "publication": "Social Science Research Network",
+      "doi": "10.2139/ssrn.2993624",
+      "url": "https://papers.ssrn.com/abstract=2993624",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "hoddinott2006shocks": {
+      "zotero_key": "PB8ICZ6W",
+      "item_type": "journalArticle",
+      "title": "Shocks and their consequences across and within households in Rural Zimbabwe",
+      "authors": [
+        "Hoddinott, John"
+      ],
+      "year": "2006",
+      "publication": "The Journal of Development Studies",
+      "doi": "10.1080/00220380500405501",
+      "url": "https://doi.org/10.1080/00220380500405501",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "mcpeak2004contrasting": {
+      "zotero_key": "A67ZKJAT",
+      "item_type": "journalArticle",
+      "title": "Contrasting income shocks with asset shocks: livestock sales in northern Kenya",
+      "authors": [
+        "McPeak, John"
+      ],
+      "year": "2004",
+      "publication": "Oxford Economic Papers",
+      "doi": "",
+      "url": "https://academic.oup.com/oep/article-abstract/56/2/263/2472414",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "zimmerman2003asset": {
+      "zotero_key": "XIR87585",
+      "item_type": "journalArticle",
+      "title": "Asset smoothing, consumption smoothing and the reproduction of inequality under risk and subsistence constraints",
+      "authors": [
+        "Zimmerman, Frederick J.",
+        "Carter, Michael R."
+      ],
+      "year": "2003",
+      "publication": "Journal of Development Economics",
+      "doi": "10.1016/S0304-3878(03)00028-2",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0304387803000282",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "scoones1998sustainable": {
+      "zotero_key": "WBN3M4TD",
+      "item_type": "report",
+      "title": "Sustainable Rural Livelihoods: A Framework for Analysis",
+      "authors": [
+        "Scoones, Ian"
+      ],
+      "year": "1998",
+      "publication": "",
+      "doi": "",
+      "url": "https://opendocs.ids.ac.uk/articles/report/Sustainable_Rural_Livelihoods_A_Framework_for_Analysis/26473384/1",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "savadogo1998adoption": {
+      "zotero_key": "5D3V3YD3",
+      "item_type": "journalArticle",
+      "title": "Adoption of improved land use technologies to increase food security in Burkina Faso: relating animal traction, productivity, and non-farm income",
+      "authors": [
+        "Savadogo, Kimseyinga",
+        "Reardon, Thomas",
+        "Pietola, Kyosti"
+      ],
+      "year": "1998",
+      "publication": "Agricultural Systems",
+      "doi": "10.1016/S0308-521X(98)00040-7",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308521X98000407",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "santos2011persistent": {
+      "zotero_key": "VD4BIGP6",
+      "item_type": "journalArticle",
+      "title": "Persistent poverty and informal credit",
+      "authors": [
+        "Santos, Paulo",
+        "Barrett, Christopher B."
+      ],
+      "year": "2011",
+      "publication": "Journal of Development Economics",
+      "doi": "10.1016/j.jdeveco.2010.08.017",
+      "url": "https://www.sciencedirect.com/science/article/pii/S030438781000101X",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "reardon2007household": {
+      "zotero_key": "H3AH47GY",
+      "item_type": "journalArticle",
+      "title": "Household income diversification into rural nonfarm activities",
+      "authors": [
+        "Reardon, Thomas",
+        "Berdegu\u00e9, Julio",
+        "Barrett, Christopher B.",
+        "Stamoulis, Kostas"
+      ],
+      "year": "2007",
+      "publication": "Transforming the rural nonfarm economy: opportunities and threats in the developing world",
+      "doi": "",
+      "url": "",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "reardon2006household": {
+      "zotero_key": "FFYW96JJ",
+      "item_type": "preprint",
+      "title": "Household Income Diversification into Rural Nonfarm Activities",
+      "authors": [
+        "Reardon, Thomas",
+        "Berdegu\u00e9, Julio",
+        "Barrett, Christopher B.",
+        "Stamoulis, Kostas"
+      ],
+      "year": "2006",
+      "publication": "",
+      "doi": "",
+      "url": "https://papers.ssrn.com/abstract=1846821",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "owusu2011non": {
+      "zotero_key": "ZF7G58VH",
+      "item_type": "journalArticle",
+      "title": "Non-farm work and food security among farm households in Northern Ghana",
+      "authors": [
+        "Owusu, Victor",
+        "Abdulai, Awudu",
+        "Abdul-Rahman, Seini"
+      ],
+      "year": "2011",
+      "publication": "Food Policy",
+      "doi": "10.1016/j.foodpol.2010.09.002",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0306919210000953",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "aloboloison2015rural": {
+      "zotero_key": "MR7MCEG9",
+      "item_type": "journalArticle",
+      "title": "Rural Livelihood Diversification in Sub-Saharan Africa: A Literature Review",
+      "authors": [
+        "Alobo Loison, Sarah"
+      ],
+      "year": "2015",
+      "publication": "The Journal of Development Studies",
+      "doi": "10.1080/00220388.2015.1046445",
+      "url": "http://www.tandfonline.com/doi/full/10.1080/00220388.2015.1046445",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "anrquez2010linkages": {
+      "zotero_key": "CCG4FM4W",
+      "item_type": "journalArticle",
+      "title": "Linkages between the farm and nonfarm sectors at the household level in rural Ghana: a consistent stochastic distance function approach",
+      "authors": [
+        "Anr\u00edquez, Gustavo",
+        "Daidone, Silvio"
+      ],
+      "year": "2010",
+      "publication": "Agricultural Economics",
+      "doi": "10.1111/j.1574-0862.2009.00425.x",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1574-0862.2009.00425.x",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "barrett2014toward": {
+      "zotero_key": "W4CBGMSQ",
+      "item_type": "journalArticle",
+      "title": "Toward a theory of resilience for international development applications",
+      "authors": [
+        "Barrett, Christopher B.",
+        "Constas, Mark A."
+      ],
+      "year": "2014",
+      "publication": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.1320880111",
+      "url": "https://www.pnas.org/doi/full/10.1073/pnas.1320880111",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "ellis2000rural": {
+      "zotero_key": "YKJ73SA3",
+      "item_type": "book",
+      "title": "Rural livelihoods and diversity in developing countries",
+      "authors": [
+        "Ellis, Frank"
+      ],
+      "year": "2000",
+      "publication": "Oxford university press",
+      "doi": "",
+      "url": "https://books.google.com/books?hl=en&lr=&id=gCKQs-3NKhUC&oi=fnd&pg=PR9&dq=Ellis,+F.+(2000b).+Rural+livelihoods+and+diversity+in+developing+countries.+Oxford+University+Press.&ots=vYUgbsmrob&sig=k93hnvpl7l668cD-OYbyqCjb3Do",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "singh1986agricultural": {
+      "zotero_key": "YKZZLGBA",
+      "item_type": "journalArticle",
+      "title": "Agricultural household models: Extensions, applications, and policy",
+      "authors": [
+        "Singh, Inderjit",
+        "Squire, Lyn",
+        "Strauss, John"
+      ],
+      "year": "1986",
+      "publication": "",
+      "doi": "",
+      "url": "https://agris.fao.org/search/en/providers/122582/records/6473663453aa8c89630cc3dc",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "porter2012shocks": {
+      "zotero_key": "URP64RHH",
+      "item_type": "journalArticle",
+      "title": "Shocks, Consumption and Income Diversification in Rural Ethiopia",
+      "authors": [
+        "Porter, Catherine"
+      ],
+      "year": "2012",
+      "publication": "Journal of Development Studies",
+      "doi": "10.1080/00220388.2011.646990",
+      "url": "http://www.tandfonline.com/doi/abs/10.1080/00220388.2011.646990",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "block2001dynamics": {
+      "zotero_key": "YRJLUR7U",
+      "item_type": "journalArticle",
+      "title": "The dynamics of livelihood diversification in post-famine Ethiopia",
+      "authors": [
+        "Block, S.",
+        "Webb, P."
+      ],
+      "year": "2001",
+      "publication": "Food Policy",
+      "doi": "10.1016/S0306-9192(01)00015-X",
+      "url": "https://www.sciencedirect.com/science/article/pii/S030691920100015X",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "canagarajah2001non": {
+      "zotero_key": "4V8J8IL6",
+      "item_type": "journalArticle",
+      "title": "Non-farm income, gender, and inequality: evidence from rural Ghana and Uganda",
+      "authors": [
+        "Canagarajah, S",
+        "Newman, C",
+        "Bhattamishra, R"
+      ],
+      "year": "2001",
+      "publication": "Food Policy",
+      "doi": "10.1016/S0306-9192(01)00011-2",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0306919201000112",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "bezu2012employment": {
+      "zotero_key": "YBGIG4P9",
+      "item_type": "journalArticle",
+      "title": "Employment Dynamics in the Rural Nonfarm Sector in Ethiopia: Do the Poor Have Time on Their Side?",
+      "authors": [
+        "Bezu, Sosina",
+        "Barrett, Christopher"
+      ],
+      "year": "2012",
+      "publication": "Journal of Development Studies",
+      "doi": "10.1080/00220388.2012.671476",
+      "url": "http://www.tandfonline.com/doi/abs/10.1080/00220388.2012.671476",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "ackah2011nonfarm": {
+      "zotero_key": "5UZHACR5",
+      "item_type": "journalArticle",
+      "title": "Nonfarm Employment and Incomes in Rural Ghana",
+      "authors": [
+        "Ackah, Charles"
+      ],
+      "year": "2011",
+      "publication": "Journal of International Development",
+      "doi": "10.1002/jid.1846",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/jid.1846",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "quisumbing2013assets": {
+      "zotero_key": "ADXREEKT",
+      "item_type": "journalArticle",
+      "title": "Assets and Poverty Traps in Rural Bangladesh",
+      "authors": [
+        "Quisumbing, Agnes R.",
+        "Baulch, Bob"
+      ],
+      "year": "2013",
+      "publication": "Journal of Development Studies",
+      "doi": "10.1080/00220388.2013.785524",
+      "url": "http://www.tandfonline.com/doi/abs/10.1080/00220388.2013.785524",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "dzanku2015household": {
+      "zotero_key": "6YBEZBF5",
+      "item_type": "journalArticle",
+      "title": "Household Welfare Effects of Agricultural Productivity: A Multidimensional Perspective from Ghana",
+      "authors": [
+        "Dzanku, Fred M."
+      ],
+      "year": "2015",
+      "publication": "The Journal of Development Studies",
+      "doi": "10.1080/00220388.2015.1010153",
+      "url": "http://www.tandfonline.com/doi/full/10.1080/00220388.2015.1010153",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "dzanku2015transient": {
+      "zotero_key": "GSRURRIP",
+      "item_type": "journalArticle",
+      "title": "Transient rural livelihoods and poverty in Ghana",
+      "authors": [
+        "Dzanku, Fred M."
+      ],
+      "year": "2015",
+      "publication": "Journal of Rural Studies",
+      "doi": "10.1016/j.jrurstud.2015.06.009",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0743016715300012",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "block2001dynamicsa": {
+      "zotero_key": "WL8YS6GZ",
+      "item_type": "journalArticle",
+      "title": "The dynamics of livelihood diversification in post-famine Ethiopia",
+      "authors": [
+        "Block, S.",
+        "Webb, P."
+      ],
+      "year": "2001",
+      "publication": "Food Policy",
+      "doi": "10.1016/S0306-9192(01)00015-X",
+      "url": "https://www.sciencedirect.com/science/article/pii/S030691920100015X",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "carter2006economics": {
+      "zotero_key": "UYWJ7EB9",
+      "item_type": "journalArticle",
+      "title": "The economics of poverty traps and persistent poverty: An asset-based approach",
+      "authors": [
+        "Carter, Michael R.",
+        "Barrett, Christopher B."
+      ],
+      "year": "2006",
+      "publication": "Journal of Development Studies",
+      "doi": "10.1080/00220380500405261",
+      "url": "http://www.tandfonline.com/doi/abs/10.1080/00220380500405261",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "barrett2014towarda": {
+      "zotero_key": "PMJ5MQGV",
+      "item_type": "journalArticle",
+      "title": "Toward a theory of resilience for international development applications",
+      "authors": [
+        "Barrett, Christopher B.",
+        "Constas, Mark A."
+      ],
+      "year": "2014",
+      "publication": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.1320880111",
+      "url": "https://pnas.org/doi/full/10.1073/pnas.1320880111",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "nagler2017non": {
+      "zotero_key": "SA5H5BUV",
+      "item_type": "journalArticle",
+      "title": "Non-farm entrepreneurship in rural sub-Saharan Africa: New empirical evidence",
+      "authors": [
+        "Nagler, Paula",
+        "Naud\u00e9, Wim"
+      ],
+      "year": "2017",
+      "publication": "Food Policy",
+      "doi": "10.1016/j.foodpol.2016.09.019",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0306919216303876",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "dedehouanou2020diversify": {
+      "zotero_key": "4FYSXJN8",
+      "item_type": "journalArticle",
+      "title": "Diversify More or Less? Household Income Generation Strategies and Food Security in Rural Nigeria",
+      "authors": [
+        "Dedehouanou, S\u00e8nakpon F. A.",
+        "McPeak, John"
+      ],
+      "year": "2020",
+      "publication": "The Journal of Development Studies",
+      "doi": "10.1080/00220388.2019.1585814",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/00220388.2019.1585814",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "ansah2021shocka": {
+      "zotero_key": "LR7YW84Y",
+      "item_type": "journalArticle",
+      "title": "Shock interactions, coping strategy choices and household food security",
+      "authors": [
+        "Ansah, Isaac Gershon Kodwo",
+        "Gardebroek, Cornelis",
+        "Ihle, Rico"
+      ],
+      "year": "2021",
+      "publication": "Climate and Development",
+      "doi": "10.1080/17565529.2020.1785832",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/17565529.2020.1785832",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "boansi2023responding": {
+      "zotero_key": "8XRTF8IL",
+      "item_type": "journalArticle",
+      "title": "Responding to harvest failure: Understanding farmers coping strategies in the semi-arid Northern Ghana",
+      "authors": [
+        "Boansi, David",
+        "Owusu, Victor",
+        "Tham-Agyekum, Enoch Kwame",
+        "Wongnaa, Camillus Abawiera",
+        "Frimpong, Joyceline Adom",
+        "Bukari, Kaderi Noagah",
+        "Ali, Zakari"
+      ],
+      "year": "2023",
+      "publication": "PLOS ONE",
+      "doi": "10.1371/journal.pone.0284328",
+      "url": "https://dx.plos.org/10.1371/journal.pone.0284328",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "marchetta2013migration": {
+      "zotero_key": "W6NPT4SW",
+      "item_type": "journalArticle",
+      "title": "Migration and nonfarm activities as income diversification strategies: the case of Northern Ghana",
+      "authors": [
+        "Marchetta, Francesca"
+      ],
+      "year": "2013",
+      "publication": "Canadian Journal of Development Studies/Revue canadienne d'\u00e9tudes du d\u00e9veloppement",
+      "doi": "10.1080/02255189.2013.755916",
+      "url": "http://www.tandfonline.com/doi/abs/10.1080/02255189.2013.755916",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "dansoabbeam2020rural": {
+      "zotero_key": "DRF2S33S",
+      "item_type": "journalArticle",
+      "title": "Rural non-farm income diversification: implications on smallholder farmers' welfare and agricultural technology adoption in Ghana",
+      "authors": [
+        "Danso-Abbeam, Gideon",
+        "Dagunga, Gilbert",
+        "Ehiakpor, Dennis Sedem"
+      ],
+      "year": "2020",
+      "publication": "Heliyon",
+      "doi": "10.1016/j.heliyon.2020.e05393",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2405844020322362",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "owusu2011nona": {
+      "zotero_key": "QFCQRU7K",
+      "item_type": "journalArticle",
+      "title": "Non-farm work and food security among farm households in Northern Ghana",
+      "authors": [
+        "Owusu, Victor",
+        "Abdulai, Awudu",
+        "Abdul-Rahman, Seini"
+      ],
+      "year": "2011",
+      "publication": "Food Policy",
+      "doi": "10.1016/j.foodpol.2010.09.002",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0306919210000953",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "senadza2012non": {
+      "zotero_key": "RXNMT7NV",
+      "item_type": "journalArticle",
+      "title": "Non\u2010farm Income Diversification in Rural Ghana: Patterns and Determinants",
+      "authors": [
+        "Senadza, Bernardin"
+      ],
+      "year": "2012",
+      "publication": "African Development Review",
+      "doi": "10.1111/j.1467-8268.2012.00322.x",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1467-8268.2012.00322.x",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "barrett2014towardb": {
+      "zotero_key": "A8EW4D8Y",
+      "item_type": "journalArticle",
+      "title": "Toward a theory of resilience for international development applications",
+      "authors": [
+        "Barrett, Christopher B.",
+        "Constas, Mark A."
+      ],
+      "year": "2014",
+      "publication": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.1320880111",
+      "url": "https://www.pnas.org/doi/full/10.1073/pnas.1320880111",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "carter2006economicsa": {
+      "zotero_key": "9897JFY3",
+      "item_type": "journalArticle",
+      "title": "The economics of poverty traps and persistent poverty: An asset-based approach",
+      "authors": [
+        "Carter, Michael R.",
+        "Barrett, Christopher B."
+      ],
+      "year": "2006",
+      "publication": "The Journal of Development Studies",
+      "doi": "10.1080/00220380500405261",
+      "url": "https://doi.org/10.1080/00220380500405261",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "afriyie2017floods": {
+      "zotero_key": "TPFHZV62",
+      "item_type": "journalArticle",
+      "title": "\u2018The floods came and we lost everything\u2019: weather extremes and households\u2019 asset vulnerability and adaptation in rural Ghana",
+      "authors": [
+        "Afriyie, Kwadwo",
+        "Ganle, John Kuumuori",
+        "Santos, Eric"
+      ],
+      "year": "2017",
+      "publication": "Climate and Development",
+      "doi": "10.1080/17565529.2017.1291403",
+      "url": "https://sci-hub.africa/10.1080/17565529.2017.1291403",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "alhassan2020farm": {
+      "zotero_key": "YBLBHZFW",
+      "item_type": "journalArticle",
+      "title": "Farm households' flood adaptation practices, resilience and food security in the Upper East region, Ghana",
+      "authors": [
+        "Alhassan, Hamdiyah"
+      ],
+      "year": "2020",
+      "publication": "Heliyon",
+      "doi": "10.1016/j.heliyon.2020.e04167",
+      "url": "https://sci-hub.africa/10.1016/j.heliyon.2020.e04167",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "adzawla2020analysis": {
+      "zotero_key": "ZTDGJERU",
+      "item_type": "journalArticle",
+      "title": "Analysis of farm households\u2019 perceived climate change impacts, vulnerability and resilience in Ghana",
+      "authors": [
+        "Adzawla, William",
+        "Azumah, Shaibu Baanni",
+        "Anani, Paul Yao",
+        "Donkoh, Samuel A."
+      ],
+      "year": "2020",
+      "publication": "Scientific African",
+      "doi": "10.1016/j.sciaf.2020.e00397",
+      "url": "https://sci-hub.africa/10.1016/j.sciaf.2020.e00397",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "combes2011remittances": {
+      "zotero_key": "23RB3IEQ",
+      "item_type": "journalArticle",
+      "title": "Remittances and Household Consumption Instability in Developing Countries",
+      "authors": [
+        "Combes, Jean-Louis",
+        "Ebeke, Christian"
+      ],
+      "year": "2011",
+      "publication": "World Development",
+      "doi": "10.1016/j.worlddev.2010.10.006",
+      "url": "https://sci-hub.africa/10.1016/j.worlddev.2010.10.006",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "rijkers2013effects": {
+      "zotero_key": "H2NQPDUE",
+      "item_type": "journalArticle",
+      "title": "The Effects of Risk and Shocks on Non-Farm Enterprise Development in Rural Ethiopia",
+      "authors": [
+        "Rijkers, Bob",
+        "S\u00f6derbom, M\u00e5ns"
+      ],
+      "year": "2013",
+      "publication": "World Development",
+      "doi": "10.1016/j.worlddev.2012.10.013",
+      "url": "https://sci-hub.africa/10.1016/j.worlddev.2012.10.013",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "nguyen2020multiple": {
+      "zotero_key": "EJGI8UJC",
+      "item_type": "journalArticle",
+      "title": "Multiple shocks and households' choice of coping strategies in rural Cambodia",
+      "authors": [
+        "Nguyen, Thanh-Tung",
+        "Nguyen, Trung Thanh",
+        "Grote, Ulrike"
+      ],
+      "year": "2020",
+      "publication": "Ecological Economics",
+      "doi": "10.1016/j.ecolecon.2019.106442",
+      "url": "https://sci-hub.africa/10.1016/j.ecolecon.2019.106442",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "coulibaly2015responding": {
+      "zotero_key": "X2YET7LG",
+      "item_type": "journalArticle",
+      "title": "Responding to Crop Failure: Understanding Farmers\u2019 Coping Strategies in Southern Malawi",
+      "authors": [
+        "Coulibaly, Jeanne",
+        "Gbetibouo, Glwadys",
+        "Kundhlande, Godfrey",
+        "Sileshi, Gudeta",
+        "Et., Al"
+      ],
+      "year": "2015",
+      "publication": "Sustainability",
+      "doi": "10.3390/su7021620",
+      "url": "https://sci-hub.africa/10.3390/su7021620",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "nguyen2019when": {
+      "zotero_key": "XXK54NT7",
+      "item_type": "journalArticle",
+      "title": "When Faced with Income and Asset Shocks, Do Poor Rural Households in Vietnam Smooth Food Consumption or Assets?",
+      "authors": [
+        "Nguyen, Giang Thi Hoang",
+        "White, Ben",
+        "Ma, Chunbo"
+      ],
+      "year": "2019",
+      "publication": "The Journal of Development Studies",
+      "doi": "10.1080/00220388.2018.1528350",
+      "url": "https://doi.org/10.1080/00220388.2018.1528350",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "rakib2016impact": {
+      "zotero_key": "J8K36T97",
+      "item_type": "journalArticle",
+      "title": "The Impact of Shocks on Gender-differentiated Asset Dynamics in Bangladesh",
+      "authors": [
+        "Rakib, Muntaha",
+        "Matz, Julia Anna"
+      ],
+      "year": "2016",
+      "publication": "The Journal of Development Studies",
+      "doi": "10.1080/00220388.2015.1093117",
+      "url": "https://doi.org/10.1080/00220388.2015.1093117",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "gao2018weather": {
+      "zotero_key": "4I9SMVT3",
+      "item_type": "journalArticle",
+      "title": "Weather Shocks, Coping Strategies, and Consumption Dynamics in Rural Ethiopia",
+      "authors": [
+        "Gao, Jianfeng",
+        "Mills, Bradford F."
+      ],
+      "year": "2018",
+      "publication": "World Development",
+      "doi": "10.1016/j.worlddev.2017.09.002",
+      "url": "https://sci-hub.africa/10.1016/j.worlddev.2017.09.002",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "yilma2014coping": {
+      "zotero_key": "6II4LFTI",
+      "item_type": "journalArticle",
+      "title": "Coping with shocks in rural Ethiopia",
+      "authors": [
+        "Yilma, Zelalem",
+        "Mebratie, Anagaw",
+        "Sparrow, Robert",
+        "Abebaw, Degnet",
+        "Et., Al"
+      ],
+      "year": "2014",
+      "publication": "The Journal of Development Studies",
+      "doi": "10.1080/00220388.2014.909028",
+      "url": "https://sci-hub.africa/10.1080/00220388.2014.909028",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "yamba2017smallholder": {
+      "zotero_key": "4EMU4MDB",
+      "item_type": "journalArticle",
+      "title": "Smallholder Farmers\u2019 Livelihood Security Options amidst Climate Variability and Change in Rural Ghana",
+      "authors": [
+        "Yamba, Sampson",
+        "Appiah, Divine O.",
+        "Pokuaa-Siaw, Lawrencia",
+        "Asante, Felix"
+      ],
+      "year": "2017",
+      "publication": "Scientifica",
+      "doi": "10.1155/2017/1868290",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1155/2017/1868290",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "ellis2000determinants": {
+      "zotero_key": "MRG3E3GE",
+      "item_type": "journalArticle",
+      "title": "The Determinants of Rural Livelihood Diversification in Developing Countries",
+      "authors": [
+        "Ellis, Frank"
+      ],
+      "year": "2000",
+      "publication": "Journal of Agricultural Economics",
+      "doi": "10.1111/j.1477-9552.2000.tb01229.x",
+      "url": "",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "wongnaanddoes": {
+      "zotero_key": "L4ACVUQ4",
+      "item_type": "journalArticle",
+      "title": "Does Farm Diversification Enhance Food and Livelihood Security? Evidence From Smallholder Cocoa Farmers in Ghana",
+      "authors": [
+        "Wongnaa, Camillus Abawiera",
+        "Prah, Stephen",
+        "Agoalikum, Patrick",
+        "Sienso, Gifty"
+      ],
+      "year": "nd",
+      "publication": "",
+      "doi": "10.1002/fes3.70241",
+      "url": "https://ezproxy.ug.edu.gh:2149/doi/10.1002/fes3.70241",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "wongnaanddoesa": {
+      "zotero_key": "TITPM273",
+      "item_type": "journalArticle",
+      "title": "Does Farm Diversification Enhance Food and Livelihood Security? Evidence From Smallholder Cocoa Farmers in Ghana",
+      "authors": [
+        "Wongnaa, Camillus Abawiera",
+        "Prah, Stephen",
+        "Agoalikum, Patrick",
+        "Sienso, Gifty"
+      ],
+      "year": "nd",
+      "publication": "",
+      "doi": "10.1002/fes3.70241",
+      "url": "https://ezproxy.ug.edu.gh:2149/doi/10.1002/fes3.70241",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "davis2009rural": {
+      "zotero_key": "YDFQ5XR3",
+      "item_type": "journalArticle",
+      "title": "Rural nonfarm employment and farming: household-level linkages",
+      "authors": [
+        "Davis, Benjamin",
+        "Winters, Paul",
+        "Reardon, Thomas",
+        "Stamoulis, Kostas"
+      ],
+      "year": "2009",
+      "publication": "Agricultural Economics",
+      "doi": "10.1111/j.1574-0862.2009.00374.x",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1574-0862.2009.00374.x",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "kazianga2006consumption": {
+      "zotero_key": "XAYSKW88",
+      "item_type": "journalArticle",
+      "title": "Consumption smoothing? Livestock, insurance and drought in rural Burkina Faso",
+      "authors": [
+        "Kazianga, Harounan",
+        "Udry, Christopher"
+      ],
+      "year": "2006",
+      "publication": "Journal of Development Economics",
+      "doi": "10.1016/j.jdeveco.2006.01.011",
+      "url": "https://sci-hub.africa/10.1016/j.jdeveco.2006.01.011",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "carter2012consumption": {
+      "zotero_key": "XGA7M4YP",
+      "item_type": "journalArticle",
+      "title": "Consumption versus asset smoothing: testing the implications of poverty trap theory in Burkina Faso",
+      "authors": [
+        "Carter, Michael R.",
+        "Lybbert, Travis J."
+      ],
+      "year": "2012",
+      "publication": "Journal of Development Economics",
+      "doi": "10.1016/j.jdeveco.2012.02.003",
+      "url": "https://sci-hub.africa/10.1016/j.jdeveco.2012.02.003",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "chaijaroen2019long": {
+      "zotero_key": "UJP8CBQU",
+      "item_type": "journalArticle",
+      "title": "Long-lasting income shocks and adaptations: Evidence from coral bleaching in Indonesia",
+      "authors": [
+        "Chaijaroen, Pasita"
+      ],
+      "year": "2019",
+      "publication": "Journal of Development Economics",
+      "doi": "10.1016/j.jdeveco.2018.10.002",
+      "url": "https://sci-hub.africa/10.1016/j.jdeveco.2018.10.002",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "asravor2018smallholder": {
+      "zotero_key": "R5ZT7XUS",
+      "item_type": "journalArticle",
+      "title": "Smallholder farmers\u2019 risk perceptions and risk management responses: Evidence from the semi-arid region of Ghana",
+      "authors": [
+        "Asravor, Richard"
+      ],
+      "year": "2018",
+      "publication": "African Journal of Economic and Management Studies",
+      "doi": "10.1108/AJEMS-10-2017-0250",
+      "url": "http://www.emerald.com/ajems/article/9/3/367-387/60422",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "nagler2017profile": {
+      "zotero_key": "T95GPQES",
+      "item_type": "journalArticle",
+      "title": "A profile of non-farm household enterprises in Sub-Saharan Africa",
+      "authors": [
+        "Nagler, Paula"
+      ],
+      "year": "2017",
+      "publication": "MERIT Working Papers",
+      "doi": "",
+      "url": "https://ideas.repec.org//p/unm/unumer/2017048.html",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "albore2025livelihood": {
+      "zotero_key": "SL3AGIBN",
+      "item_type": "journalArticle",
+      "title": "Livelihood resilience capacity and its determinants of Lowland Smallholder farmers to climate change-induced hazards in Wolaita Zone, Southern Ethiopia",
+      "authors": [
+        "Albore, Asfaw",
+        "Tesfay, Girmay",
+        "Zenebe, Amanuel",
+        "Abadi, Nigussie"
+      ],
+      "year": "2025",
+      "publication": "Sustainable Futures",
+      "doi": "10.1016/j.sftr.2025.101370",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2666188825009311",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "mohammed2021livelihood": {
+      "zotero_key": "BVLGZT6G",
+      "item_type": "journalArticle",
+      "title": "Livelihood diversification strategies and resilience to climate change in semi-arid northern Ghana",
+      "authors": [
+        "Mohammed, Kamaldeen",
+        "Batung, Evans",
+        "Kansanga, Moses",
+        "Nyantakyi-Frimpong, Hanson",
+        "Luginaah, Isaac"
+      ],
+      "year": "2021",
+      "publication": "Climatic Change",
+      "doi": "10.1007/s10584-021-03034-y",
+      "url": "https://doi.org/10.1007/s10584-021-03034-y",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "magesa2023understanding": {
+      "zotero_key": "U4QAL29A",
+      "item_type": "journalArticle",
+      "title": "Understanding the farmers\u2019 choices and adoption of adaptation strategies, and plans to climate change impact in Africa: A systematic review",
+      "authors": [
+        "Magesa, Bahati A.",
+        "Mohan, Geetha",
+        "Matsuda, Hirotaka",
+        "Melts, Indrek",
+        "Kefi, Mohamed",
+        "Fukushi, Kensuke"
+      ],
+      "year": "2023",
+      "publication": "Climate Services",
+      "doi": "10.1016/j.cliser.2023.100362",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2405880723000237",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "tanner2015livelihood": {
+      "zotero_key": "TRBIEJED",
+      "item_type": "journalArticle",
+      "title": "Livelihood resilience in the face of climate change",
+      "authors": [
+        "Tanner, Thomas",
+        "Lewis, David",
+        "Wrathall, David",
+        "Bronen, Robin",
+        "Cradock-Henry, Nick",
+        "Huq, Saleemul",
+        "Lawless, Chris",
+        "Nawrotzki, Raphael",
+        "Prasad, Vivek",
+        "Rahman, Md Ashiqur",
+        "Alaniz, Ryan",
+        "King, Katherine",
+        "McNamara, Karen",
+        "Nadiruzzaman, Md",
+        "Henly-Shepard, Sarah",
+        "Thomalla, Frank"
+      ],
+      "year": "2015",
+      "publication": "Nature Climate Change",
+      "doi": "10.1038/nclimate2431",
+      "url": "https://www.nature.com/articles/nclimate2431",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "acosta2021coping": {
+      "zotero_key": "5JMDHPVW",
+      "item_type": "journalArticle",
+      "title": "Coping with climate shocks: The complex role of livestock portfolios",
+      "authors": [
+        "Acosta, Alejandro",
+        "Nicolli, Francesco",
+        "Karfakis, Panagiotis"
+      ],
+      "year": "2021",
+      "publication": "World Development",
+      "doi": "10.1016/j.worlddev.2021.105546",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305750X21001613",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "belay2017smallholder": {
+      "zotero_key": "HLZMIGAB",
+      "item_type": "journalArticle",
+      "title": "Smallholder farmers\u2019 adaptation to climate change and determinants of their adaptation decisions in the Central Rift Valley of Ethiopia",
+      "authors": [
+        "Belay, Abrham",
+        "Recha, John W.",
+        "Woldeamanuel, Teshale",
+        "Morton, John F."
+      ],
+      "year": "2017",
+      "publication": "Agriculture & Food Security",
+      "doi": "10.1186/s40066-017-0100-1",
+      "url": "https://doi.org/10.1186/s40066-017-0100-1",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "jellason2022systematic": {
+      "zotero_key": "K8IMHK8I",
+      "item_type": "journalArticle",
+      "title": "A systematic review of smallholder farmers\u2019 climate change adaptation and enabling conditions for knowledge integration in Sub-Saharan African (SSA) drylands",
+      "authors": [
+        "Jellason, Nugun P.",
+        "Salite, Daniela",
+        "Conway, John S.",
+        "Ogbaga, Chukwuma C."
+      ],
+      "year": "2022",
+      "publication": "Environmental Development",
+      "doi": "10.1016/j.envdev.2022.100733",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2211464522000355",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "ogunyiola2022smallholder": {
+      "zotero_key": "UR25UA2K",
+      "item_type": "journalArticle",
+      "title": "Smallholder farmers\u2019 engagement with climate smart agriculture in Africa: role of local knowledge and upscaling",
+      "authors": [
+        "Ogunyiola, Ayorinde",
+        "Gardezi, Maaz",
+        "Vij, Sumit"
+      ],
+      "year": "2022",
+      "publication": "Climate Policy",
+      "doi": "10.1080/14693062.2021.2023451",
+      "url": "https://doi.org/10.1080/14693062.2021.2023451",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "assan2018coping": {
+      "zotero_key": "GW3PMND9",
+      "item_type": "journalArticle",
+      "title": "Coping with and Adapting to Climate Change: A Gender Perspective from Smallholder Farming in Ghana",
+      "authors": [
+        "Assan, Elsie",
+        "Suvedi, Murari",
+        "Olabisi, Laura Schmitt",
+        "Allen, Andrea"
+      ],
+      "year": "2018",
+      "publication": "Environments",
+      "doi": "10.3390/environments5080086",
+      "url": "https://www.mdpi.com/2076-3298/5/8/86",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "appiah2025improving": {
+      "zotero_key": "BSQUX8ND",
+      "item_type": "journalArticle",
+      "title": "Improving smallholder farmers\u2019 access to and utilization of climate information services in sub-Saharan Africa through social networks: A systematic review",
+      "authors": [
+        "Appiah, Collins E.",
+        "Quarmine, William",
+        "Osei-Amponsah, Charity",
+        "Okem, Andrew E.",
+        "Sarpong, Daniel B."
+      ],
+      "year": "2025",
+      "publication": "Climate Services",
+      "doi": "10.1016/j.cliser.2024.100528",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2405880724000839",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "magesa2023understandinga": {
+      "zotero_key": "IMKACQ8Q",
+      "item_type": "journalArticle",
+      "title": "Understanding the farmers\u2019 choices and adoption of adaptation strategies, and plans to climate change impact in Africa: A systematic review",
+      "authors": [
+        "Magesa, Bahati A.",
+        "Mohan, Geetha",
+        "Matsuda, Hirotaka",
+        "Melts, Indrek",
+        "Kefi, Mohamed",
+        "Fukushi, Kensuke"
+      ],
+      "year": "2023",
+      "publication": "Climate Services",
+      "doi": "10.1016/j.cliser.2023.100362",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2405880723000237",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "onyango2023climate": {
+      "zotero_key": "G5TINN53",
+      "item_type": "journalArticle",
+      "title": "Climate Change Adaptation Strategies among Smallholder Farmers in Sub-Saharan Africa: A Systematic Review",
+      "authors": [
+        "Onyango, Rohin",
+        "Nzengya, Daniel"
+      ],
+      "year": "2023",
+      "publication": "African Multidisciplinary Journal of Research",
+      "doi": "10.71064/spu.amjr.1.1.208",
+      "url": "https://journals1.spu.ac.ke/index.php/amjr/article/view/208",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "asante2021climate": {
+      "zotero_key": "QGRX5MJ3",
+      "item_type": "journalArticle",
+      "title": "Climate change and variability awareness and livelihood adaptive strategies among smallholder farmers in semi-arid northern Ghana",
+      "authors": [
+        "Asante, F.",
+        "Guodaar, Lawrence",
+        "Arimiyaw, Saasi"
+      ],
+      "year": "2021",
+      "publication": "Environmental development",
+      "doi": "10.1016/j.envdev.2021.100629",
+      "url": "",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "lawlor2019cash": {
+      "zotero_key": "AM88X5XV",
+      "item_type": "journalArticle",
+      "title": "CASH TRANSFERS ENABLE HOUSEHOLDS TO COPE WITH AGRICULTURAL PRODUCTION AND PRICE SHOCKS: EVIDENCE FROM ZAMBIA",
+      "authors": [
+        "Lawlor, Kathleen",
+        "Handa, Sudhanshu",
+        "Seidenfeld, David"
+      ],
+      "year": "2019",
+      "publication": "The journal of development studies",
+      "doi": "10.1080/00220388.2017.1393519",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6581456/",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "mishra2002stability": {
+      "zotero_key": "H6ASA2MB",
+      "item_type": "journalArticle",
+      "title": "Stability of Farm Income and the Role of Nonfarm Income in U.S. Agriculture",
+      "authors": [
+        "Mishra, Ashok K.",
+        "Sandretto, Carmen L."
+      ],
+      "year": "2002",
+      "publication": "Applied Economic Perspectives and Policy",
+      "doi": "10.1111/1058-7195.00014",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/1058-7195.00014",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "lowder2014global": {
+      "zotero_key": "Y8GJHA8A",
+      "item_type": "blogPost",
+      "title": "The Global Distribution of Smallholder and Family Farms",
+      "authors": [
+        "Lowder, Sarah",
+        "Raney, Terri",
+        "Skoet, Jakob"
+      ],
+      "year": "2014",
+      "publication": "",
+      "doi": "",
+      "url": "https://www.cgap.org/blog/global-distribution-of-smallholder-and-family-farms",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "quandt2021coping": {
+      "zotero_key": "EPQFYCLH",
+      "item_type": "journalArticle",
+      "title": "Coping with drought: Narratives from smallholder farmers in semi-arid Kenya",
+      "authors": [
+        "Quandt, Amy"
+      ],
+      "year": "2021",
+      "publication": "International Journal of Disaster Risk Reduction",
+      "doi": "10.1016/j.ijdrr.2021.102168",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2212420921001345",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "haggblade2007transforming": {
+      "zotero_key": "AFD8T3A6",
+      "item_type": "book",
+      "title": "Transforming the Rural Nonfarm Economy: Opportunities and Threats in the Developing World",
+      "authors": [
+        "Haggblade, Steven",
+        "Hazell, Peter B. R.",
+        "Reardon, Thomas"
+      ],
+      "year": "2007",
+      "publication": "Intl Food Policy Res Inst",
+      "doi": "",
+      "url": "",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "nkurunziza2025coping": {
+      "zotero_key": "JHFJFSI4",
+      "item_type": "journalArticle",
+      "title": "Coping mechanisms: how female-headed households manage shocks through diversified livelihoods",
+      "authors": [
+        "Nkurunziza, Fabrice",
+        "Kabanda, Richard",
+        "McSharry, Patrick"
+      ],
+      "year": "2025",
+      "publication": "Environment, Development and Sustainability",
+      "doi": "10.1007/s10668-025-06409-8",
+      "url": "https://doi.org/10.1007/s10668-025-06409-8",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "kapoor2021effectiveness": {
+      "zotero_key": "YUS36G3U",
+      "item_type": "journalArticle",
+      "title": "Effectiveness of non-farm diversification on rural household income \u2013 evidence and policy implications from India",
+      "authors": [
+        "Kapoor, Shreya",
+        "Kapoor, Sanjeev"
+      ],
+      "year": "2021",
+      "publication": "International Journal of Development Issues",
+      "doi": "10.1108/IJDI-03-2021-0065",
+      "url": "https://www.emerald.com/insight/content/doi/10.1108/ijdi-03-2021-0065/full/html",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "tambo2017enhancing": {
+      "zotero_key": "LY3TYHKW",
+      "item_type": "journalArticle",
+      "title": "Enhancing resilience to climate shocks through farmer innovation: evidence from northern Ghana",
+      "authors": [
+        "Tambo, Justice A.",
+        "W\u00fcnscher, Tobias"
+      ],
+      "year": "2017",
+      "publication": "Regional Environmental Change",
+      "doi": "10.1007/s10113-017-1113-9",
+      "url": "https://doi.org/10.1007/s10113-017-1113-9",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "chamberlin2015who": {
+      "zotero_key": "G9VTCR6T",
+      "item_type": "journalArticle",
+      "title": "Who are smallholders, what do they do and how are they linked with markets?",
+      "authors": [
+        "Chamberlin, Jordan"
+      ],
+      "year": "2015",
+      "publication": "",
+      "doi": "",
+      "url": "https://agris.fao.org/search/en/providers/122566/records/6473920168b4c299a3f9f1ff",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "wan2016income": {
+      "zotero_key": "JDEG3K75",
+      "item_type": "journalArticle",
+      "title": "Income Diversification: A Strategy for Rural Region Risk Management",
+      "authors": [
+        "Wan, Jinhong",
+        "Li, Ruoxi",
+        "Wang, Wenxin",
+        "Liu, Zhongmei",
+        "Chen, Bizhen"
+      ],
+      "year": "2016",
+      "publication": "Sustainability",
+      "doi": "10.3390/su8101064",
+      "url": "https://www.mdpi.com/2071-1050/8/10/1064",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "ramilan2022quantifying": {
+      "zotero_key": "LBRG3B39",
+      "item_type": "journalArticle",
+      "title": "Quantifying Farm Household Resilience and the Implications of Livelihood Heterogeneity in the Semi-Arid Tropics of India",
+      "authors": [
+        "Ramilan, Thiagarajah",
+        "Kumar, Shalander",
+        "Haileslassie, Amare",
+        "Craufurd, Peter",
+        "Scrimgeour, Frank",
+        "Kattarkandi, Byjesh",
+        "Whitbread, Anthony"
+      ],
+      "year": "2022",
+      "publication": "Agriculture",
+      "doi": "10.3390/agriculture12040466",
+      "url": "https://www.mdpi.com/2077-0472/12/4/466",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "iqbal2021quest": {
+      "zotero_key": "MZYZCCGP",
+      "item_type": "journalArticle",
+      "title": "A Quest for Livelihood Sustainability? Patterns, Motives and Determinants of Non-Farm Income Diversification among Agricultural Households in Punjab, Pakistan",
+      "authors": [
+        "Iqbal, Muhammad Amjed",
+        "Rizwan, Muhammad",
+        "Abbas, Azhar",
+        "Makhdum, Muhammad Sohail Amjad",
+        "Kousar, Rakhshanda",
+        "Nazam, Muhammad",
+        "Samie, Abdus",
+        "Nadeem, Nasir"
+      ],
+      "year": "2021",
+      "publication": "Sustainability",
+      "doi": "10.3390/su13169084",
+      "url": "https://www.mdpi.com/2071-1050/13/16/9084",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "getahunnddrivers": {
+      "zotero_key": "DS7PZFGQ",
+      "item_type": "journalArticle",
+      "title": "Drivers of income diversification among rural households in the Ethiopian central highlands",
+      "authors": [
+        "Getahun, Wudineh",
+        "Haji, Jema",
+        "Mehare, Abule",
+        "Zemedu, Lemma"
+      ],
+      "year": "nd",
+      "publication": "",
+      "doi": "10.1002/fes3.443",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/fes3.443",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "do2023role": {
+      "zotero_key": "MCW3ZY3J",
+      "item_type": "journalArticle",
+      "title": "The Role of Savings and Income Diversification in Households\u2019 Resilience Strategies: Evidence from Rural Vietnam",
+      "authors": [
+        "Do, Manh Hung"
+      ],
+      "year": "2023",
+      "publication": "Social Indicators Research",
+      "doi": "10.1007/s11205-023-03141-6",
+      "url": "https://doi.org/10.1007/s11205-023-03141-6",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "dedehouanou2018diversify": {
+      "zotero_key": "55BRVZNC",
+      "item_type": "preprint",
+      "title": "Diversify More or Less? Household Resilience and Food Security in Rural Nigeria",
+      "authors": [
+        "Dedehouanou, Senakpon F. A.",
+        "McPeak, John G."
+      ],
+      "year": "2018",
+      "publication": "",
+      "doi": "10.2139/ssrn.3159328",
+      "url": "https://papers.ssrn.com/abstract=3159328",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "dansoabbeam2020rurala": {
+      "zotero_key": "5LT9SE2D",
+      "item_type": "journalArticle",
+      "title": "Rural non-farm income diversification: implications on smallholder farmers' welfare and agricultural technology adoption in Ghana",
+      "authors": [
+        "Danso-Abbeam, Gideon",
+        "Dagunga, Gilbert",
+        "Ehiakpor, Dennis Sedem"
+      ],
+      "year": "2020",
+      "publication": "Heliyon",
+      "doi": "10.1016/j.heliyon.2020.e05393",
+      "url": "https://www.cell.com/heliyon/abstract/S2405-8440(20)32236-2",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "chamberlin2007defining": {
+      "zotero_key": "SXRZ5C87",
+      "item_type": "journalArticle",
+      "title": "Defining smallholder agriculture in Ghana: Who are smallholders, what do they do and how are they linked with markets?",
+      "authors": [
+        "Chamberlin, Jordan"
+      ],
+      "year": "2007",
+      "publication": "International Food Policy Research Institute",
+      "doi": "",
+      "url": "https://hdl.handle.net/10568/160177",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "bojnec2021farm": {
+      "zotero_key": "839A4UXM",
+      "item_type": "journalArticle",
+      "title": "Farm Household Income Diversification as a Survival Strategy",
+      "authors": [
+        "Bojnec, \u0160tefan",
+        "Knific, Kristina"
+      ],
+      "year": "2021",
+      "publication": "Sustainability",
+      "doi": "10.3390/su13116341",
+      "url": "https://www.mdpi.com/2071-1050/13/11/6341",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "asfaw2017determinants": {
+      "zotero_key": "PAPCGEBF",
+      "item_type": "journalArticle",
+      "title": "Determinants of non-farm livelihood diversification: evidence from rainfed-dependent smallholder farmers in northcentral Ethiopia (Woleka sub-basin)",
+      "authors": [
+        "Asfaw, Amogne",
+        "Simane, Belay",
+        "Hassen, Ali",
+        "Bantider, Amare"
+      ],
+      "year": "2017",
+      "publication": "Development Studies Research",
+      "doi": "10.1080/21665095.2017.1413411",
+      "url": "https://doi.org/10.1080/21665095.2017.1413411",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "barrett2001income": {
+      "zotero_key": "FX7GMKYT",
+      "item_type": "journalArticle",
+      "title": "Income diversification, poverty traps and policy shocks in C\u00f4te d\u2019Ivoire and Kenya",
+      "authors": [
+        "Barrett, Christopher B",
+        "Bezuneh, Mesfin",
+        "Aboud, Abdillahi"
+      ],
+      "year": "2001",
+      "publication": "Food Policy",
+      "doi": "10.1016/S0306-9192(01)00017-3",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0306919201000173",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "ayambila2023determinants": {
+      "zotero_key": "NKIPYSFQ",
+      "item_type": "journalArticle",
+      "title": "Determinants of micro and small enterprises financial performance in the non-farm sector of Ghana: A quantile regression approach",
+      "authors": [
+        "Ayambila, Sylvester N."
+      ],
+      "year": "2023",
+      "publication": "Cogent Economics & Finance",
+      "doi": "10.1080/23322039.2023.2225331",
+      "url": "https://doi.org/10.1080/23322039.2023.2225331",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "dary2022agricultural": {
+      "zotero_key": "A2QTWS3B",
+      "item_type": "journalArticle",
+      "title": "Agricultural trade credit: Evidence from smallholder primary producers in Ghana",
+      "authors": [
+        "Dary, Stanley Kojo"
+      ],
+      "year": "2022",
+      "publication": "Journal of Economic and Financial Sciences",
+      "doi": "10.4102/jef.v15i1.768",
+      "url": "https://jefjournal.org.za/index.php/jef/article/view/768",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "anang2019determinants": {
+      "zotero_key": "LR587I7U",
+      "item_type": "journalArticle",
+      "title": "Determinants of Off-Farm Income among Smallholder Rice Farmers in Northern Ghana: Application of a Double-Hurdle Model",
+      "authors": [
+        "Anang, Benjamin Tetteh",
+        "Yeboah, Richard W. N."
+      ],
+      "year": "2019",
+      "publication": "Advances in Agriculture",
+      "doi": "10.1155/2019/7246176",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1155/2019/7246176",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "amankwah2013enhancing": {
+      "zotero_key": "KWTLPM9Z",
+      "item_type": "journalArticle",
+      "title": "Enhancing food security in Northern Ghana through smallholder small ruminant production and marketing",
+      "authors": [
+        "Amankwah, K."
+      ],
+      "year": "2013",
+      "publication": "",
+      "doi": "10.18174/282342",
+      "url": "https://research.wur.nl/en/publications/enhancing-food-security-in-northern-ghana-through-smallholder-sma/",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "nkegbe2018rural": {
+      "zotero_key": "AQH6JD4D",
+      "item_type": "journalArticle",
+      "title": "Rural Non-Farm Engagement and Agriculture Commercialization in Ghana: Complements or Competitors?",
+      "authors": [
+        "Nkegbe, Paul Kwame",
+        "Araar, Abdelkrim",
+        "Abu, Benjamin",
+        "Ustarz, Yazidu",
+        "Alhassan, Hamdiyah",
+        "Setsoafia, Edinam Dope",
+        "Abdul-Wahab, Shamsia"
+      ],
+      "year": "2018",
+      "publication": "SSRN Electronic Journal",
+      "doi": "10.2139/ssrn.3293320",
+      "url": "https://www.ssrn.com/abstract=3293320",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "akosikumah2025improving": {
+      "zotero_key": "GWVPGCTJ",
+      "item_type": "journalArticle",
+      "title": "Improving farm households\u2019 economic status to address food security in Ghana: The role of participation in nonfarm activities",
+      "authors": [
+        "Akosikumah, Eli Andrew",
+        "Alhassan, Hamdiyah",
+        "Kwakwa, Paul Adjei"
+      ],
+      "year": "2025",
+      "publication": "Heliyon",
+      "doi": "10.1016/j.heliyon.2025.e42496",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11869022/",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "bahta2020smallholder": {
+      "zotero_key": "Q3DS2YID",
+      "item_type": "journalArticle",
+      "title": "Smallholder livestock farmers coping and adaptation strategies to agricultural drought",
+      "authors": [
+        "Bahta, Y.T."
+      ],
+      "year": "2020",
+      "publication": "AIMS Agriculture and Food",
+      "doi": "10.3934/agrfood.2020.4.964",
+      "url": "http://www.aimspress.com/article/10.3934/agrfood.2020.4.964",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "kuivanen2016characterising": {
+      "zotero_key": "8YUJR5E5",
+      "item_type": "journalArticle",
+      "title": "Characterising the diversity of smallholder farming systems and their constraints and opportunities for innovation: A case study from the Northern Region, Ghana",
+      "authors": [
+        "Kuivanen, K. S.",
+        "Alvarez, S.",
+        "Michalscheck, M.",
+        "Adjei-Nsiah, S.",
+        "Descheemaeker, K.",
+        "Mellon-Bedi, S.",
+        "Groot, J. C. J."
+      ],
+      "year": "2016",
+      "publication": "NJAS - Wageningen Journal of Life Sciences",
+      "doi": "10.1016/j.njas.2016.04.003",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1573521416300240",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "lange2014livestock": {
+      "zotero_key": "8AGGYFJC",
+      "item_type": "journalArticle",
+      "title": "Livestock as an Imperfect Bu\ufb00er Stock in Poorly Integrated Markets",
+      "authors": [
+        "Lange, Simon",
+        "Reimers, Malte"
+      ],
+      "year": "2014",
+      "publication": "",
+      "doi": "",
+      "url": "",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "boansi2023respondinga": {
+      "zotero_key": "47DVZCSY",
+      "item_type": "journalArticle",
+      "title": "Responding to harvest failure: Understanding farmers coping strategies in the semi-arid Northern Ghana",
+      "authors": [
+        "Boansi, David",
+        "Owusu, Victor",
+        "Tham-Agyekum, Enoch Kwame",
+        "Wongnaa, Camillus Abawiera",
+        "Frimpong, Joyceline Adom",
+        "Bukari, Kaderi Noagah"
+      ],
+      "year": "2023",
+      "publication": "PLOS ONE",
+      "doi": "10.1371/journal.pone.0284328",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0284328",
+      "extracted_pages": [],
+      "notes_count": 1,
+      "notes_preview": [
+        "This is a good paper to read fully."
+      ]
+    },
+    "mandheterogeneous": {
+      "zotero_key": "DFPGTWG2",
+      "item_type": "journalArticle",
+      "title": "Heterogeneous Effects of Farm and Nonfarm Income on Household Consumption Expenditure and Inequality",
+      "authors": [
+        "Ma, Wanglin",
+        "Zheng, Hongyun",
+        "Vatsa, Puneet"
+      ],
+      "year": "nd",
+      "publication": "Review of Development Economics",
+      "doi": "10.1111/rode.70059",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/rode.70059",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "salifu2024political": {
+      "zotero_key": "W9WCD5AN",
+      "item_type": "journalArticle",
+      "title": "The political economy of income diversification and food security in Northern Ghana",
+      "authors": [
+        "Salifu, Gamel Abdul-Nasser",
+        "Salifu, Zubeiru"
+      ],
+      "year": "2024",
+      "publication": "Cogent Food & Agriculture",
+      "doi": "10.1080/23311932.2024.2325205",
+      "url": "https://doi.org/10.1080/23311932.2024.2325205",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "appiahtwumasi2022crop": {
+      "zotero_key": "5DX99H5W",
+      "item_type": "journalArticle",
+      "title": "Crop diversification and farm household food and nutrition security in Northern Ghana",
+      "authors": [
+        "Appiah-Twumasi, Mark",
+        "Asale, Maxwell Anamdare"
+      ],
+      "year": "2022",
+      "publication": "Environment, Development and Sustainability",
+      "doi": "10.1007/s10668-022-02703-x",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9568956/",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "barrett2001nonfarm": {
+      "zotero_key": "4LF3GSM4",
+      "item_type": "journalArticle",
+      "title": "Nonfarm income diversification and household livelihood strategies in rural Africa: concepts, dynamics, and policy implications",
+      "authors": [
+        "Barrett, C. B",
+        "Reardon, T",
+        "Webb, P"
+      ],
+      "year": "2001",
+      "publication": "Food Policy",
+      "doi": "10.1016/S0306-9192(01)00014-8",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0306919201000148",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "anang2023influence": {
+      "zotero_key": "BRC5JC6E",
+      "item_type": "journalArticle",
+      "title": "The influence of off-farm work on farm income among smallholder farm households in northern Ghana",
+      "authors": [
+        "Anang, Benjamin Tetteh",
+        "Apedo, Clever Kwasi"
+      ],
+      "year": "2023",
+      "publication": "Cogent Economics & Finance",
+      "doi": "10.1080/23322039.2023.2196861",
+      "url": "https://doi.org/10.1080/23322039.2023.2196861",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "davis2017are": {
+      "zotero_key": "RKPY2JF5",
+      "item_type": "journalArticle",
+      "title": "Are African households (not) leaving agriculture? Patterns of households\u2019 income sources in rural Sub-Saharan Africa",
+      "authors": [
+        "Davis, Benjamin",
+        "Di Giuseppe, Stefania",
+        "Zezza, Alberto"
+      ],
+      "year": "2017",
+      "publication": "Food Policy",
+      "doi": "10.1016/j.foodpol.2016.09.018",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0306919216303864",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "ngoma2024climate": {
+      "zotero_key": "LD4NMSCL",
+      "item_type": "journalArticle",
+      "title": "Climate shocks, vulnerability, resilience and livelihoods in rural Zambia",
+      "authors": [
+        "Ngoma, Hambulo",
+        "Finn, Arden",
+        "Kabisa, Mulako"
+      ],
+      "year": "2024",
+      "publication": "Climate and Development",
+      "doi": "10.1080/17565529.2023.2246031",
+      "url": "https://doi.org/10.1080/17565529.2023.2246031",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "mandheterogeneousa": {
+      "zotero_key": "3IRJY6UB",
+      "item_type": "journalArticle",
+      "title": "Heterogeneous Effects of Farm and Nonfarm Income on Household Consumption Expenditure and Inequality",
+      "authors": [
+        "Ma, Wanglin",
+        "Zheng, Hongyun",
+        "Vatsa, Puneet"
+      ],
+      "year": "nd",
+      "publication": "Review of Development Economics",
+      "doi": "10.1111/rode.70059",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/rode.70059",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "berhanu2024smallholder": {
+      "zotero_key": "H3SUKINE",
+      "item_type": "journalArticle",
+      "title": "Smallholder farmers\u2019 coping strategies to climate change and variability: Evidence from Ethiopia",
+      "authors": [
+        "Berhanu, Assefa A.",
+        "Ayele, Zewdu B.",
+        "Dagnew, Dessalegn C.",
+        "Fenta, Abeje B.",
+        "Kassie, Koyachew E."
+      ],
+      "year": "2024",
+      "publication": "Climate Services",
+      "doi": "10.1016/j.cliser.2024.100509",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2405880724000645",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "anang2020does": {
+      "zotero_key": "LX2S3GF5",
+      "item_type": "journalArticle",
+      "title": "Does Off-Farm Work Improve Farm Income? Empirical Evidence from Tolon District in Northern Ghana",
+      "authors": [
+        "Anang, Benjamin Tetteh",
+        "Nkrumah-Ennin, Kwame",
+        "Nyaaba, Joshua Anamsigiya"
+      ],
+      "year": "2020",
+      "publication": "Advances in Agriculture",
+      "doi": "10.1155/2020/1406594",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1155/2020/1406594",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "senadza2012nona": {
+      "zotero_key": "43CDHQTQ",
+      "item_type": "journalArticle",
+      "title": "Non-farm Income Diversification in Rural Ghana: Patterns and Determinants",
+      "authors": [
+        "Senadza, Bernardin"
+      ],
+      "year": "2012",
+      "publication": "African Development Review",
+      "doi": "10.1111/j.1467-8268.2012.00322.x",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8268.2012.00322.x",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "michalscheck2023preparing": {
+      "zotero_key": "EKUBACX6",
+      "item_type": "journalArticle",
+      "title": "Preparing for, coping with and bouncing back after shocks. A nuanced resilience assessment for smallholder farms and farmers in Northern Ghana",
+      "authors": [
+        "Michalscheck, Mirja",
+        "Kizito, Fred",
+        "Kotu, Bekele H.",
+        "Avornyo, Franklin K.",
+        "Timler, Carl",
+        "Groot, Jeroen C. J."
+      ],
+      "year": "2023",
+      "publication": "International Journal of Agricultural Sustainability",
+      "doi": "10.1080/14735903.2023.2241283",
+      "url": "https://doi.org/10.1080/14735903.2023.2241283",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "nabweteme2025livelihood": {
+      "zotero_key": "6U4G3RVY",
+      "item_type": "journalArticle",
+      "title": "Livelihood security shocks and coping strategies in the drylands of Kenya and Uganda \u2013 a seasonal analysis",
+      "authors": [
+        "Nabweteme, Hawah",
+        "Bostedt, G\u00f6ran",
+        "Turinawe, Alice"
+      ],
+      "year": "2025",
+      "publication": "Development Studies Research",
+      "doi": "10.1080/21665095.2025.2516434",
+      "url": "https://doi.org/10.1080/21665095.2025.2516434",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    },
+    "lanjouw2001rural": {
+      "zotero_key": "TPH5IU8N",
+      "item_type": "journalArticle",
+      "title": "The rural non-farm sector: issues and evidence from developing countries",
+      "authors": [
+        "Lanjouw, Jean O.",
+        "Lanjouw, Peter"
+      ],
+      "year": "2001",
+      "publication": "Agricultural Economics",
+      "doi": "10.1111/j.1574-0862.2001.tb00051.x",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1574-0862.2001.tb00051.x",
+      "extracted_pages": [],
+      "notes_count": 0,
+      "notes_preview": []
+    }
+  }
+}

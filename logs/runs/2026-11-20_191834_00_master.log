@@ -1,0 +1,188 @@
+
+  ___  ____  ____  ____  ____ ®
+ /__    /   ____/   /   ____/      17.0
+___/   /   /___/   /   /___/       MP—Parallel Edition
+
+ Statistics and Data Science       Copyright 1985-2021 StataCorp LLC
+                                   StataCorp
+                                   4905 Lakeway Drive
+                                   College Station, Texas 77845 USA
+                                   800-STATA-PC        https://www.stata.com
+                                   979-696-4600        stata@stata.com
+
+Stata license: 25-user 2-core network perpetual
+Serial number: 501706338468
+  Licensed to: James Quarshie
+               Menorah Analytics
+
+Notes:
+      1. Stata is running in batch mode.
+      2. Unicode is supported; see help unicode_advice.
+      3. More than 2 billion observations are allowed; see help obs_advice.
+      4. Maximum number of variables is set to 5,000 but can be increased;
+          see help set_maxvar.
+
+. do "/Users/james/Library/CloudStorage/GoogleDrive-j4clear@gmail.com/My Drive/
+> 0001_ai_product/agentic-research-kit/src/stata/00_master.do" 
+
+. * 00_master.do — Master Stata Batch Execution Script
+. clear all
+
+. set more off
+
+. capture log close
+
+. 
+. * Initialize structured metric export file for bridge_stata.py -> ground_trut
+> h.json
+. cap postclose m_handle
+
+. postfile m_handle str64 metric_key double value str12 type int decimals str12
+>  unit str64 source ///
+>     using "outputs/metrics/stata_raw_metrics.csv", replace
+
+. 
+. * Run modular pipeline steps
+. do "src/stata/01_clean_merge.do"
+
+. * 01_clean_merge.do — Data Cleaning & Variable Construction
+. * NOTE: Never overwrite files inside data/raw/. Save cleaned files to data/pr
+> ocessed/.
+. 
+. display as text "[STEP 1] Loading and cleaning raw datasets..."
+[STEP 1] Loading and cleaning raw datasets...
+
+. capture webuse nlswork, clear
+
+. if _rc != 0 {
+.     display as text "Offline mode: loading cached panel_clean.dta..."
+.     use "data/processed/panel_clean.dta", clear
+. }
+
+. else {
+.     save "data/processed/panel_clean.dta", replace
+(file data/processed/panel_clean.dta not found)
+file data/processed/panel_clean.dta saved
+. }
+
+. 
+end of do-file
+
+. do "src/stata/02_estimations.do"
+
+. * 02_estimations.do — Empirical Estimations & Ground-Truth Metric Export
+. * Every statistic cited in draft_report.md must be posted to m_handle below.
+. 
+. display as text "[STEP 2] Running estimations and exporting ground-truth metr
+> ics..."
+[STEP 2] Running estimations and exporting ground-truth metrics...
+
+. 
+. use "data/processed/panel_clean.dta", clear
+(National Longitudinal Survey of Young Women, 14-24 years old in 1968)
+
+. 
+. * Set panel structure
+. xtset idcode year
+
+Panel variable: idcode (unbalanced)
+ Time variable: year, 68 to 88, but with gaps
+         Delta: 1 unit
+
+. 
+. * Run fixed-effects wage regression with clustered standard errors
+. xtreg ln_wage union age tenure i.year, fe vce(cluster idcode)
+
+Fixed-effects (within) regression               Number of obs     =     19,010
+Group variable: idcode                          Number of groups  =      4,134
+
+R-squared:                                      Obs per group:
+     Within  = 0.1286                                         min =          1
+     Between = 0.1001                                         avg =        4.6
+     Overall = 0.0988                                         max =         12
+
+                                                F(14,4133)        =      90.82
+corr(u_i, Xb) = -0.0020                         Prob > F          =     0.0000
+
+                             (Std. err. adjusted for 4,134 clusters in idcode)
+------------------------------------------------------------------------------
+             |               Robust
+     ln_wage | Coefficient  std. err.      t    P>|t|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+       union |   .1004619   .0097021    10.35   0.000     .0814405    .1194833
+         age |   .0284622   .0113082     2.52   0.012     .0062921    .0506322
+      tenure |   .0172599   .0011655    14.81   0.000     .0149748     .019545
+             |
+        year |
+         71  |  -.0026178   .0156226    -0.17   0.867    -.0332466     .028011
+         72  |  -.0279381   .0256646    -1.09   0.276    -.0782545    .0223784
+         73  |  -.0572464   .0361399    -1.58   0.113       -.1281    .0136072
+         77  |  -.1423461   .0800072    -1.78   0.075    -.2992033     .014511
+         78  |  -.1338952   .0915179    -1.46   0.144    -.3133195     .045529
+         80  |  -.2062136   .1136819    -1.81   0.070    -.4290913    .0166642
+         82  |  -.2498414    .136438    -1.83   0.067    -.5173333    .0176505
+         83  |  -.2555036    .147412    -1.73   0.083    -.5445104    .0335032
+         85  |  -.2785718   .1698393    -1.64   0.101    -.6115482    .0544046
+         87  |  -.3163091   .1927575    -1.64   0.101    -.6942176    .0615994
+         88  |  -.3296217    .207661    -1.59   0.113     -.736749    .0775056
+             |
+       _cons |   .9690487   .2375229     4.08   0.000      .503376    1.434722
+-------------+----------------------------------------------------------------
+     sigma_u |  .41058363
+     sigma_e |  .25620187
+         rho |  .71975122   (fraction of variance due to u_i)
+------------------------------------------------------------------------------
+
+. 
+. * Extract headline metrics
+. local n_obs = e(N)
+
+. local n_ind = e(N_g)
+
+. local b_union = _b[union]
+
+. local se_union = _se[union]
+
+. local t_union = abs(`b_union' / `se_union')
+
+. if !missing(e(df_r)) {
+.     local p_union = 2 * ttail(e(df_r), `t_union')
+. }
+
+. else {
+.     local p_union = 2 * (1 - normal(`t_union'))
+. }
+
+. 
+. * Export metrics to stata_raw_metrics.csv via m_handle
+. post m_handle ("sample_size_total")    (`n_obs')    ("int")   (0) ("raw") ("0
+> 2_estimations.do:L17")
+
+. post m_handle ("unique_individuals")   (`n_ind')    ("int")   (0) ("raw") ("0
+> 2_estimations.do:L18")
+
+. post m_handle ("union_premium_coef")   (`b_union')  ("float") (4) ("raw") ("0
+> 2_estimations.do:L19")
+
+. post m_handle ("union_premium_se")     (`se_union') ("float") (4) ("raw") ("0
+> 2_estimations.do:L20")
+
+. post m_handle ("union_premium_pvalue") (`p_union')  ("float") (4) ("raw") ("0
+> 2_estimations.do:L21")
+
+. 
+. display as result "[STEP 2 DONE] 5 headline metrics posted successfully."
+[STEP 2 DONE] 5 headline metrics posted successfully.
+
+. 
+end of do-file
+
+. 
+. * Close metric export stream cleanly
+. postclose m_handle
+
+. display as result "[DONE] Master do-file completed successfully."
+[DONE] Master do-file completed successfully.
+
+. 
+end of do-file

@@ -1,0 +1,19 @@
+=========================================================================
+  AGENTIC RESEARCH KIT — R STATISTICAL ANALYSIS PIPELINE
+=========================================================================
+
+[STEP 1] Starting R data cleaning & preparation...
+  -> Loading existing panel from: data/processed/panel_clean.dta 
+  [OK] Cleaned panel: 19010 observations across 4134 unique workers.
+  [OK] Saved: data/processed/panel_clean.csv
+[STEP 1 DONE] R data cleaning complete.
+
+[STEP 2] Running R empirical estimations...
+  Model: Two-Way Fixed Effects (N=19010, Workers=4134)
+  Union Premium: 0.1005 (SE: 0.0097, t: 10.35, p: 0.0000e+00)
+  [OK] Exported 5 headline metrics -> outputs/metrics/r_raw_metrics.csv
+[STEP 2 DONE] R estimations complete.
+
+=========================================================================
+  [PASS] R Pipeline executed successfully.
+=========================================================================

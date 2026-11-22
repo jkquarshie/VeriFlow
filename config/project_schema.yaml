@@ -1,0 +1,15 @@
+# Project Schema & Validation Rules
+project:
+  name: "Empirical Research & Automated Reporting Pipeline"
+  version: "1.0.0"
+
+data:
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  id_variables: ["hhid", "wave"]
+
+validation:
+  strict_orphan_numbers: true
+  default_numeric_tolerance: 0.001
+  allowed_small_integers: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
