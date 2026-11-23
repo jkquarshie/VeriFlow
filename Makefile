@@ -24,6 +24,7 @@ ZOTERO_JSON ?= config/zotero_collections.json
 REF_DOCX    ?= config/reference.docx
 REF_PPTX    ?= config/reference.pptx
 REF_CSS     ?= config/pdf_style.css
+CSL_FILE    ?= config/apa.csl
 
 .PHONY: help init wizard install install-optional install-R-deps doctor setup sync-zotero zotero-local zotero-collections zotero-check zotero-setup lit-search lit-review estimate estimate-r estimate-py estimate-stata estimate-eviews figures verify slides publish publish-pdf handoff handoff-init clean-interim status all cost-report cost-reset test
 
@@ -209,11 +210,13 @@ publish: verify ## Compile verified Markdown report to branded Word (.docx)
 		$(PANDOC) $(FINAL_MD) \
 			-o $(FINAL_DOCX) \
 			--reference-doc=$(REF_DOCX) \
-			$(shell test -f $(BIB_FILE) && echo "--bibliography=$(BIB_FILE) --citeproc" || echo ""); \
+			$(shell test -f $(BIB_FILE) && echo "--bibliography=$(BIB_FILE) --citeproc" || echo "") \
+			$(shell test -f $(CSL_FILE) && echo "--csl=$(CSL_FILE)" || echo ""); \
 	else \
 		$(PANDOC) $(FINAL_MD) \
 			-o $(FINAL_DOCX) \
-			$(shell test -f $(BIB_FILE) && echo "--bibliography=$(BIB_FILE) --citeproc" || echo ""); \
+			$(shell test -f $(BIB_FILE) && echo "--bibliography=$(BIB_FILE) --citeproc" || echo "") \
+			$(shell test -f $(CSL_FILE) && echo "--csl=$(CSL_FILE)" || echo ""); \
 	fi
 	@echo "[PUBLISH] Word deliverable compiled -> $(FINAL_DOCX)"
 
@@ -222,13 +225,16 @@ publish-pdf: verify ## Compile verified Markdown report to executive PDF (requir
 	@if command -v weasyprint >/dev/null 2>&1; then \
 		$(PANDOC) $(FINAL_MD) -o $(FINAL_PDF) --pdf-engine=weasyprint \
 			$(shell test -f $(REF_CSS) && echo "--css=$(REF_CSS)" || echo "") \
-			$(shell test -f $(BIB_FILE) && echo "--bibliography=$(BIB_FILE) --citeproc" || echo ""); \
+			$(shell test -f $(BIB_FILE) && echo "--bibliography=$(BIB_FILE) --citeproc" || echo "") \
+			$(shell test -f $(CSL_FILE) && echo "--csl=$(CSL_FILE)" || echo ""); \
 	elif command -v typst >/dev/null 2>&1; then \
 		$(PANDOC) $(FINAL_MD) -o $(FINAL_PDF) --pdf-engine=typst \
-			$(shell test -f $(BIB_FILE) && echo "--bibliography=$(BIB_FILE) --citeproc" || echo ""); \
+			$(shell test -f $(BIB_FILE) && echo "--bibliography=$(BIB_FILE) --citeproc" || echo "") \
+			$(shell test -f $(CSL_FILE) && echo "--csl=$(CSL_FILE)" || echo ""); \
 	elif command -v pdflatex >/dev/null 2>&1; then \
 		$(PANDOC) $(FINAL_MD) -o $(FINAL_PDF) \
-			$(shell test -f $(BIB_FILE) && echo "--bibliography=$(BIB_FILE) --citeproc" || echo ""); \
+			$(shell test -f $(BIB_FILE) && echo "--bibliography=$(BIB_FILE) --citeproc" || echo "") \
+			$(shell test -f $(CSL_FILE) && echo "--csl=$(CSL_FILE)" || echo ""); \
 	else \
 		echo "[FATAL] No PDF engine found. Install weasyprint (pip install weasyprint) or typst (https://typst.app)."; exit 2; \
 	fi
