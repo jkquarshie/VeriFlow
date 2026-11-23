@@ -25,7 +25,7 @@ REF_DOCX    ?= config/reference.docx
 REF_PPTX    ?= config/reference.pptx
 REF_CSS     ?= config/pdf_style.css
 
-.PHONY: help init wizard install install-optional install-R-deps doctor setup sync-zotero zotero-local zotero-collections zotero-check zotero-setup lit-search lit-review estimate estimate-r estimate-py estimate-stata figures verify slides publish publish-pdf handoff handoff-init clean-interim status all cost-report cost-reset test
+.PHONY: help init wizard install install-optional install-R-deps doctor setup sync-zotero zotero-local zotero-collections zotero-check zotero-setup lit-search lit-review estimate estimate-r estimate-py estimate-stata estimate-eviews figures verify slides publish publish-pdf handoff handoff-init clean-interim status all cost-report cost-reset test
 
 help: ## Display available pipeline commands
 	@echo ""
@@ -161,6 +161,10 @@ estimate-py: ## Execute a Python analysis script and sync metrics to ground_trut
 		--script $(SCRIPT) \
 		--ground-truth $(GT_JSON)
 	@echo "[ESTIMATE-PY] Python analysis completed"
+	@echo "[$$(date '+%Y-%m-%d %H:%M:%S')] $@ completed" >> .ag_handlog
+
+estimate-eviews: ## Display EViews execution bridge instructions and compatibility guidance
+	@$(PYTHON) src/python/bridge_eviews.py
 	@echo "[$$(date '+%Y-%m-%d %H:%M:%S')] $@ completed" >> .ag_handlog
 
 figures: ## Generate charts and coefficient plots from Stata and Python
