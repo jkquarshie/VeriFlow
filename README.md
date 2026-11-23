@@ -36,7 +36,11 @@ VeriFlow is designed from the ground up for agentic development. Pre-configured 
 VeriFlow provides the verification and pipeline architecture, while your specific project supplies the content:
 
 * **Your Data (`data/raw/` & `data/processed/`):**
-  Place your raw datasets (`.dta`, `.csv`, `.xlsx`, `.parquet`) into `data/raw/`. The raw directory is strictly immutable. Your agent writes cleaning scripts to output verified data into `data/processed/`.
+  Place your raw datasets (`.dta`, `.csv`, `.xlsx`, `.parquet`) into `data/raw/`. The raw directory is strictly immutable. Your agent writes your data cleaning and merging pipelines using the tool you prefer:
+  * **Stata**: `src/stata/01_clean_merge.do`
+  * **R**: `src/r/01_clean_merge.R`
+  * **Python**: `src/python/data_cleaning.py`
+  The cleaning script saves the reproducible, analysis-ready dataset directly into `data/processed/`.
 * **Your Schema (`config/project_schema.yaml`):**
   Define your project title, unit-of-analysis identifiers (e.g., `firm_id`, `year`), and numeric verification thresholds.
 * **Your Methodology (`src/stata/`, `src/r/`, `src/python/`):**
