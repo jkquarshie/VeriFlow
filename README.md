@@ -24,7 +24,7 @@ If the `doctor` finishes with **✅ Environment check complete**, your environme
 
 ## 🤖 Working With Your AI Agent (Claude Code, OpenCode, Gemini CLI)
 
-VeriFlow is designed from the ground up for agentic development. Pre-configured agent governance protocols reside in `AGENTS.md` and `CLAUDE.md`.
+VeriFlow is designed from the ground up for agentic development. Pre-configured agent governance protocols reside in `AGENTS.md`.
 
 ### 1. Starting a New Project with Your Agent
 1. Open your agent in your cloned directory (e.g. `claude` or `opencode`).

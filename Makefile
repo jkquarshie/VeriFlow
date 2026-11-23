@@ -67,10 +67,8 @@ test: ## Run automated unit tests across doctor, bridges, plots, and wrapper
 setup: ## Initialize directory structure, symlinks, and executable permissions
 	@mkdir -p data/{raw,interim,processed} outputs/{metrics,tables,figures,reports} logs/{runs,validation}
 	@chmod +x src/python/*.py src/agents/tools/verify_hook.sh
-	@ln -sf CLAUDE.md AGENTS.md
-	@ln -sf CLAUDE.md GEMINI.md
 	@test -f .env || cp .env.example .env
-	@echo "[SETUP] Directories initialized, CLAUDE.md symlinked, and scripts marked executable."
+	@echo "[SETUP] Directories initialized and scripts marked executable."
 	@echo "[SETUP] Run 'make doctor' to verify your environment is fully configured."
 	@echo "[$$(date '+%Y-%m-%d %H:%M:%S')] $@ completed" >> .ag_handlog
 
