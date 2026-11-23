@@ -26,7 +26,7 @@ REF_PPTX    ?= config/reference.pptx
 REF_CSS     ?= config/pdf_style.css
 CSL_FILE    ?= config/apa.csl
 
-.PHONY: help init wizard install install-optional install-R-deps doctor setup sync-zotero zotero-local zotero-collections zotero-check zotero-setup lit-search lit-review estimate estimate-r estimate-py estimate-stata estimate-eviews figures verify slides publish publish-pdf handoff handoff-init clean-interim status all cost-report cost-reset test
+.PHONY: help init wizard contract install install-optional install-R-deps doctor setup sync-zotero zotero-local zotero-collections zotero-check zotero-setup lit-search lit-review estimate estimate-r estimate-py estimate-stata estimate-eviews figures verify slides publish publish-pdf handoff handoff-init clean-interim status all cost-report cost-reset test
 
 help: ## Display available pipeline commands
 	@echo ""
@@ -39,6 +39,9 @@ help: ## Display available pipeline commands
 
 init: ## Run the interactive onboarding wizard (dependencies, tools, Zotero, auth)
 	@$(PYTHON) src/python/setup_wizard.py
+
+contract: ## Interactively define project econometric protocol and assumptions
+	@$(PYTHON) src/python/setup_contract.py
 
 wizard: init ## Alias for 'make init'
 

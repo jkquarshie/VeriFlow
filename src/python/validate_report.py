@@ -327,19 +327,25 @@ def run_validation(
 
     if passed:
         clean_markdown = strip_metric_tags(draft_text)
+        disclaimer = (
+            "> **Verification Notice**: Text-to-code numerical reconciliation passed. "
+            "All empirical claims reconcile with canonical execution logs. "
+            "(Validates reporting fidelity; does not replace methodological peer review).\n\n"
+        )
+        final_output = disclaimer + clean_markdown
         output_path.parent.mkdir(parents=True, exist_ok=True)
-        output_path.write_text(clean_markdown, encoding="utf-8")
+        output_path.write_text(final_output, encoding="utf-8")
         print(
-            f"[PASS] Verification succeeded ({tags_checked} metrics, {citations_checked} citations). "
+            f"[PASS] Text-to-code reconciliation succeeded ({tags_checked} metrics, {citations_checked} citations). "
             f"Clean report written to {output_path}"
         )
-        print(f"[LOG]  Audit certificate saved to {audit_log_path}")
+        print(f"[LOG]  Reconciliation certificate saved to {audit_log_path}")
         return 0
 
-    print(f"[FAIL] Verification failed with {len(errors)} error(s):", file=sys.stderr)
+    print(f"[FAIL] Text-to-code reconciliation failed with {len(errors)} error(s):", file=sys.stderr)
     for err in errors:
         print(f"  - Line {err['line']} [{err['type']}]: {err['message']}", file=sys.stderr)
-    print(f"[LOG]  Full audit diff saved to {audit_log_path}", file=sys.stderr)
+    print(f"[LOG]  Full reconciliation diff saved to {audit_log_path}", file=sys.stderr)
     return 1
 
 
