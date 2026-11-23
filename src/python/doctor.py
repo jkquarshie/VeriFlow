@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """
-doctor.py — Pre-flight Environment Diagnostic for Agentic Research Kit.
+doctor.py — Pre-flight Environment Diagnostic for VeriFlow.
 
 Verifies that all required system binaries, environment keys, Python libraries,
 local Zotero desktop app, and directory structures are properly configured before
 running analysis or compiling reports. Prints actionable copy-paste quick-fix commands.
 """
 
+import argparse
+import datetime
 import os
 import platform
 import shutil
@@ -21,6 +23,8 @@ try:
 except ImportError:
     from src.python.zotero_local import find_local_zotero_db, list_local_collections
 
+
+# ── Binary search lists ──────────────────────────────────────────────────────
 
 COMMON_STATA_BINARIES = [
     "stata-mp",
@@ -56,9 +60,32 @@ REQUIRED_DIRS = [
     "logs/validation",
 ]
 
+# Placeholder values that should NOT be treated as real credentials
+_PLACEHOLDER_VALUES = {
+    "",
+    "your_deepinfra_key_here",
+    "your_zotero_api_key_here",
+    "your_numeric_user_or_group_id",
+    "123456",
+}
+
+
+# ── Handlog helper ───────────────────────────────────────────────────────────
+
+def _append_handlog(message: str) -> None:
+    """Append a timestamped entry to .ag_handlog."""
+    try:
+        ts = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        with open(".ag_handlog", "a", encoding="utf-8") as f:
+            f.write(f"[{ts}] {message}\n")
+    except Exception:
+        pass  # non-critical
+
+
+# ── Individual checks ────────────────────────────────────────────────────────
 
 def load_env(env_path: Path = Path(".env")) -> Dict[str, str]:
-    env_vars = {}
+    env_vars: Dict[str, str] = {}
     if env_path.exists():
         for line in env_path.read_text(encoding="utf-8").splitlines():
             line = line.strip()
@@ -125,32 +152,49 @@ def check_pdf_engine() -> Tuple[str, str, str]:
     return "WARN", "PDF Engine", "None found. Install weasyprint (pip install weasyprint) for direct PDF compilation."
 
 
-def check_zotero(env_vars: Dict[str, str]) -> Tuple[str, str, str]:
+def check_zotero(env_vars: Dict[str, str], *, verbose: bool = False) -> Tuple[str, str, str]:
+    """Check for Zotero local app or cloud API credentials.
+
+    By default the full filesystem path of the local SQLite database is masked
+    to '[REDACTED]' in the output to avoid leaking file locations on shared
+    machines.  Pass ``verbose=True`` (via ``--verbose`` on the CLI) to show the
+    full path.
+    """
     # 1. Local App detection
     try:
         local_db = find_local_zotero_db()
         if local_db and local_db.exists():
+            db_display = str(local_db) if verbose else "[REDACTED]"
             try:
                 colls = list_local_collections(local_db)
                 total = sum(c["item_count"] for c in colls)
-                return "PASS", "Zotero: Local App", f"Detected ({local_db.name}, {len(colls)} colls, ~{total} items, Zero-Auth ready)"
+                return (
+                    "PASS",
+                    "Zotero: Local App",
+                    f"Detected ({local_db.name}, {len(colls)} colls, ~{total} items, Zero-Auth ready)"
+                    if verbose
+                    else f"Detected ({len(colls)} colls, ~{total} items, Zero-Auth ready)",
+                )
             except Exception:
-                return "PASS", "Zotero: Local App", f"Detected ({local_db.name}, Zero-Auth ready)"
+                return (
+                    "PASS",
+                    "Zotero: Local App",
+                    f"Detected ({db_display}, Zero-Auth ready)",
+                )
     except (PermissionError, OSError):
         pass
 
     # 2. Cloud credentials in .env
     z_key = env_vars.get("ZOTERO_API_KEY", "")
     z_id = env_vars.get("ZOTERO_LIBRARY_ID", "")
-    placeholders = {"your_zotero_api_key_here", "your_numeric_user_or_group_id", ""}
-    if z_key and z_id and z_key not in placeholders and z_id not in placeholders:
+    if z_key and z_id and z_key not in _PLACEHOLDER_VALUES and z_id not in _PLACEHOLDER_VALUES:
         return "PASS", "Zotero: Cloud API v3", f"Configured (Library ID: {z_id})"
 
     return "WARN", "Zotero Integration", "Neither local app database nor cloud API keys configured."
 
 
 def check_env_file() -> Tuple[List[Tuple[str, str, str]], Dict[str, str]]:
-    results = []
+    results: List[Tuple[str, str, str]] = []
     env_path = Path(".env")
     if not env_path.exists():
         results.append(("FAIL", ".env File", "Missing. Run 'make init' or 'make setup' to create."))
@@ -161,17 +205,24 @@ def check_env_file() -> Tuple[List[Tuple[str, str, str]], Dict[str, str]]:
 
     # DeepInfra
     di_key = env_vars.get("DEEPINFRA_API_KEY", "")
-    if not di_key or "your_" in di_key:
+    if not di_key or di_key in _PLACEHOLDER_VALUES:
         results.append(("WARN", "DEEPINFRA_API_KEY", "Not set or placeholder. Required for low-cost agent routing."))
     else:
         results.append(("PASS", "DEEPINFRA_API_KEY", f"Configured ({di_key[:6]}...)"))
+        # 1.4 — Audit log that a real credential was loaded
+        _append_handlog("⚙️  doctor.py loaded DEEPINFRA_API_KEY from .env")
+
+    # Zotero API key (audit only — the check itself is in check_zotero)
+    z_key = env_vars.get("ZOTERO_API_KEY", "")
+    if z_key and z_key not in _PLACEHOLDER_VALUES:
+        _append_handlog("⚙️  doctor.py loaded ZOTERO_API_KEY from .env")
 
     return results, env_vars
 
 
 def check_python_packages() -> Tuple[List[Tuple[str, str, str]], List[str]]:
-    results = []
-    missing_core = []
+    results: List[Tuple[str, str, str]] = []
+    missing_core: List[str] = []
     packages = [
         ("pandas", "Core data manipulation"),
         ("numpy", "Numerical computing"),
@@ -194,8 +245,10 @@ def check_directories() -> Tuple[str, str, str]:
     return "FAIL", "Repository Directories", f"Missing {len(missing)} folders: {', '.join(missing[:3])}. Run 'make setup'."
 
 
+# ── Quick‑fix suggestions ────────────────────────────────────────────────────
+
 def get_quick_fixes(checks: List[Tuple[str, str, str]], missing_core: List[str]) -> List[str]:
-    fixes = []
+    fixes: List[str] = []
     system = platform.system()
 
     if missing_core:
@@ -227,6 +280,8 @@ def get_quick_fixes(checks: List[Tuple[str, str, str]], missing_core: List[str])
     return fixes
 
 
+# ── Engine auto‑selection ────────────────────────────────────────────────────
+
 def write_default_engine(statuses: List[Tuple[str, str, str]]) -> None:
     """Determine preferred engine and write to .engine sentinel file.
     Preference order: Stata > R > Python.
@@ -245,13 +300,24 @@ def write_default_engine(statuses: List[Tuple[str, str, str]]) -> None:
                 break
     try:
         Path(".engine").write_text(engine + "\n")
+        _append_handlog(f"⚙️  doctor.py auto-selected engine: {engine}")
     except Exception as e:
         print(f"⚠️  WARN | Engine sentinel write failed: {e}")
 
 
+# ── Main ─────────────────────────────────────────────────────────────────────
+
 def main() -> None:
+    parser = argparse.ArgumentParser(description="VeriFlow pre-flight environment diagnostic")
+    parser.add_argument(
+        "--verbose", "-v",
+        action="store_true",
+        help="Show full filesystem paths (e.g. Zotero database location)",
+    )
+    args = parser.parse_args()
+
     print("\n=========================================================================")
-    print("  AGENTIC RESEARCH KIT — PRE-FLIGHT ENVIRONMENT DIAGNOSTIC")
+    print("  VERIFLOW — PRE-FLIGHT ENVIRONMENT DIAGNOSTIC")
     print("=========================================================================\n")
 
     checks: List[Tuple[str, str, str]] = []
@@ -265,7 +331,7 @@ def main() -> None:
     env_checks, env_vars = check_env_file()
     checks.extend(env_checks)
 
-    checks.append(check_zotero(env_vars))
+    checks.append(check_zotero(env_vars, verbose=args.verbose))
 
     pkg_checks, missing_core = check_python_packages()
     checks.extend(pkg_checks)
@@ -290,7 +356,7 @@ def main() -> None:
             print(f"   [{idx}] {fix}")
         print(" " + "-" * 73)
         print("   👉 Or run the interactive setup wizard: make init (or make wizard)")
-    
+
     # Write engine sentinel based on detected binaries
     write_default_engine(checks)
 

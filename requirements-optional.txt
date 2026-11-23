@@ -1,7 +1,13 @@
-# Optional enhancements for Agentic Research Kit
+# Optional enhancements for VeriFlow
 # - weasyprint: compile clean PDFs directly from Markdown/HTML without LaTeX
 # - openpyxl: read and write Excel (.xlsx) survey datasets
 # - pyarrow: fast columnar parquet data manipulation
+# - pip-audit: scan installed packages for known vulnerabilities
+# - ruff: fast Python linter and formatter
+# - mypy: static type checker
 weasyprint>=60.0
 openpyxl>=3.1.0
 pyarrow>=14.0.0
+pip-audit>=2.6.0
+ruff>=0.4.0
+mypy>=1.9.0

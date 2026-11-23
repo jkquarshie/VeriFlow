@@ -1,0 +1,53 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# VeriFlow .gitignore
+# ──────────────────────────────────────────────────────────────────────────────
+
+# ── Secrets & local configuration (NEVER commit real credentials) ────────────
+.env
+.zotero
+.engine
+
+# ── Runtime artefacts ────────────────────────────────────────────────────────
+.ag_handlog
+stata.log
+*.log
+logs/runs/
+logs/validation/
+
+# ── Python bytecode & caches ─────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# ── Virtual environments ─────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── IDE / editor files ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Dependency lock (committed deliberately — do NOT ignore) ─────────────────
+# requirements-lock.txt  ← intentionally tracked
+
+# ── Caches ───────────────────────────────────────────────────────────────────
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# ── DVC (future — data version control artefacts) ────────────────────────────
+# /data/raw/*.dvc   ← tracked by DVC

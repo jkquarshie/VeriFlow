@@ -3,6 +3,9 @@ set -e
 
 echo "=== VeriFlow test harness ==="
 
+# Change to the repository root (parent of the test directory)
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+
 # 1. Doctor
 make doctor
 

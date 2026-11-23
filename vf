@@ -1,40 +1,93 @@
 #!/usr/bin/env bash
-# VeriFlow (vf) – thin wrapper that forwards commands to the Makefile
-# Allows calls like "vf init" or "vf estimate-r" while re‑using all existing Make recipes.
+# ──────────────────────────────────────────────────────────────────────────────
+# VeriFlow (vf) – thin wrapper that forwards commands to the Makefile.
+# Allows calls like "vf init" or "vf estimate-r" while re‑using all existing
+# Make recipes.
+#
+# SECURITY: Only whitelisted commands are accepted. Arbitrary arguments are
+# passed through to `make`, but the target name itself is validated against a
+# known‑safe list to prevent injection (e.g. "vf 'clean && rm -rf /'").
+# ──────────────────────────────────────────────────────────────────────────────
 
 set -euo pipefail
 
+# ── Whitelist of allowed commands ────────────────────────────────────────────
+ALLOWED_COMMANDS=(
+    init
+    wizard
+    doctor
+    setup
+    install
+    install-optional
+    install-R-deps
+    estimate
+    estimate-stata
+    estimate-r
+    estimate-py
+    estimate-eviews
+    figures
+    verify
+    slides
+    publish
+    publish-pdf
+    handoff
+    handoff-init
+    clean-interim
+    status
+    all
+    cost-report
+    cost-reset
+    test
+    lint
+    typecheck
+    zotero-setup
+    zotero-check
+    zotero-local
+    zotero-collections
+    sync-zotero
+    lit-search
+    lit-review
+    help
+)
+
+# ── Show help if no command supplied ─────────────────────────────────────────
 if [[ $# -eq 0 ]]; then
-    echo "VeriFlow – available commands:"
-    make help
+    echo ""
+    echo "  VeriFlow (vf) – Command‑Line Interface"
+    echo "  ───────────────────────────────────────"
+    echo ""
+    echo "  Usage:  vf <command> [options]"
+    echo ""
+    echo "  Allowed commands:"
+    printf '    %s\n' "${ALLOWED_COMMANDS[@]}"
+    echo ""
+    echo "  Run 'vf help' for the full pipeline reference."
+    echo ""
     exit 0
 fi
 
-cmd=$1
+cmd="$1"
 shift || true
 
-case "$cmd" in
-    init)           make init "$@" ;;
-    doctor)         make doctor "$@" ;;
-    setup)          make setup "$@" ;;
-    estimate)       make estimate "$@" ;;
-    estimate-r)     make estimate-r "$@" ;;
-    estimate-py)    make estimate-py SCRIPT="${1:-}" "${@:2}" ;;
-    figures)        make figures "$@" ;;
-    verify)         make verify "$@" ;;
-    publish)        make publish "$@" ;;
-    publish-pdf)    make publish-pdf "$@" ;;
-    slides)         make slides "$@" ;;
-    handoff)        make handoff "$@" ;;
-    zotero-setup)   make zotero-setup "$@" ;;
-    zotero-check)   make zotero-check "$@" ;;
-    zotero-local)   make zotero-local "$@" ;;
-    sync-zotero)    make sync-zotero "$@" ;;
-    lit-search)     make lit-search "$@" ;;
-    lit-review)     make lit-review "$@" ;;
-    *)
-        echo "❌ Unknown vf command: $cmd"
-        echo "Available commands: init doctor setup estimate estimate-r estimate-py figures verify publish publish-pdf slides handoff zotero-setup zotero-check zotero-local sync-zotero lit-search lit-review"
-        exit 1
-        ;;
-esac
+# ── Validate the command against the whitelist ───────────────────────────────
+is_allowed=false
+for allowed in "${ALLOWED_COMMANDS[@]}"; do
+    if [[ "$cmd" == "$allowed" ]]; then
+        is_allowed=true
+        break
+    fi
+done
+
+if [[ "$is_allowed" != true ]]; then
+    echo "❌ Unknown or disallowed vf command: '$cmd'"
+    echo ""
+    echo "Allowed commands:"
+    printf '  %s\n' "${ALLOWED_COMMANDS[@]}"
+    echo ""
+    echo "If you believe this command should be supported, add it to the"
+    echo "ALLOWED_COMMANDS list in this script ($(basename "$0"))."
+    exit 1
+fi
+
+# ── Dispatch to Make ─────────────────────────────────────────────────────────
+exec make "$cmd" "$@"
