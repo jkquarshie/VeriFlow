@@ -25,7 +25,7 @@ REF_DOCX    ?= config/reference.docx
 REF_PPTX    ?= config/reference.pptx
 REF_CSS     ?= config/pdf_style.css
 
-.PHONY: help init wizard install install-optional install-R-deps doctor setup sync-zotero zotero-local zotero-collections zotero-check zotero-setup lit-search lit-review estimate estimate-r estimate-py estimate-stata figures verify slides publish publish-pdf handoff handoff-init clean-interim status all cost-report cost-reset
+.PHONY: help init wizard install install-optional install-R-deps doctor setup sync-zotero zotero-local zotero-collections zotero-check zotero-setup lit-search lit-review estimate estimate-r estimate-py estimate-stata figures verify slides publish publish-pdf handoff handoff-init clean-interim status all cost-report cost-reset test
 
 help: ## Display available pipeline commands
 	@echo ""
@@ -57,6 +57,11 @@ install-R-deps: ## Install required R packages from requirements-R.txt
 doctor: ## Pre-flight check: verify Stata, Python, Pandoc, .env, and packages
 	@$(PYTHON) src/python/doctor.py
 	@echo "[DOCTOR] Environment check completed"
+	@echo "[$$(date '+%Y-%m-%d %H:%M:%S')] $@ completed" >> .ag_handlog
+
+test: ## Run automated unit tests across doctor, bridges, plots, and wrapper
+	@$(PYTHON) -m unittest discover -s tests -v
+	@echo "[TEST] All unit tests passed"
 	@echo "[$$(date '+%Y-%m-%d %H:%M:%S')] $@ completed" >> .ag_handlog
 
 setup: ## Initialize directory structure, symlinks, and executable permissions
