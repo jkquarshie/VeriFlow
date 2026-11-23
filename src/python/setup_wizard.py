@@ -304,7 +304,7 @@ def main() -> None:
     print("  You are ready to run the pipeline. Here are your next recommended commands:\n")
     print("  1. Verify environment anytime:    make doctor")
     print("  2. Test/sync your Zotero library: make zotero-check  (or make sync-zotero)")
-    print("  3. Run econometric estimations:   make estimate      (or make estimate-py)")
+    print("  3. Run analysis & estimations:    make estimate      (or make estimate-py)")
     print("  4. Generate publication figures:  make figures")
     print("  5. Compile verified Word report:  make publish")
     print("  6. Compile presentation slides:   make slides\n")

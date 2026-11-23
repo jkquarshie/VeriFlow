@@ -40,7 +40,7 @@ help: ## Display available pipeline commands
 init: ## Run the interactive onboarding wizard (dependencies, tools, Zotero, auth)
 	@$(PYTHON) src/python/setup_wizard.py
 
-contract: ## Interactively define project econometric protocol and assumptions
+contract: ## Interactively define project research protocol, variables, and verification standards
 	@$(PYTHON) src/python/setup_contract.py
 
 wizard: init ## Alias for 'make init'
