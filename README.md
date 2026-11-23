@@ -7,18 +7,44 @@
 ## 📦 Quick Start (All Users)
 
 ```bash
-# Clone the repository
-git clone https://github.com/<YOUR_GITHUB_USERNAME>/VeriFlow.git
-cd VeriFlow
+# Clone the repository (or clone directly as your custom project directory)
+git clone https://github.com/jkquarshie/VeriFlow.git my-research-project
+cd my-research-project
 
 # Install core Python dependencies (requires Python ≥3.8)
 make install
 
-# Verify the environment – the doctor will detect which analysis engines are available
+# Verify the environment – doctor detects available engines (Stata, R, Python)
 make doctor
 ```
 
-If the `doctor` finishes with **✅ Environment check complete**, you are ready to run the pipeline.
+If the `doctor` finishes with **✅ Environment check complete**, your environment is verified and ready.
+
+---
+
+## 🤖 Working With Your AI Agent (Claude Code, OpenCode, Gemini CLI)
+
+VeriFlow is designed from the ground up for agentic development. Pre-configured agent governance protocols reside in `AGENTS.md` and `CLAUDE.md`.
+
+### 1. Starting a New Project with Your Agent
+1. Open your agent in your cloned directory (e.g. `claude` or `opencode`).
+2. Give the agent its startup prompt:
+   > *"Read `AGENTS.md` and `HANDOFF.md`. Run `vf doctor` to verify our setup, then ask me about my research objectives so we can configure the project."*
+3. The agent verifies the environment, checks your available engines, and asks for your research questions, datasets, and methods.
+
+### 2. How VeriFlow Adapts to Your Custom Project
+VeriFlow provides the verification and pipeline architecture, while your specific project supplies the content:
+
+* **Your Data (`data/raw/` & `data/processed/`):**
+  Place your raw datasets (`.dta`, `.csv`, `.xlsx`, `.parquet`) into `data/raw/`. The raw directory is strictly immutable. Your agent writes cleaning scripts to output verified data into `data/processed/`.
+* **Your Schema (`config/project_schema.yaml`):**
+  Define your project title, unit-of-analysis identifiers (e.g., `firm_id`, `year`), and numeric verification thresholds.
+* **Your Methodology (`src/stata/`, `src/r/`, `src/python/`):**
+  Whether estimating Difference-in-Differences, Panel IV, or Machine Learning models, your agent creates scripts that log model outputs to `outputs/metrics/ground_truth.json`.
+* **Your Literature:**
+  Sync your local desktop Zotero library (`vf sync-zotero`) or auto-search OpenAlex (`vf lit-search QUERY="your topic"`) to automatically collect BibTeX keys and PDFs.
+* **Anti-Hallucination Report Verification:**
+  When drafting (`outputs/reports/draft_report.md`), the agent tags claims with metric keys (`{{0.155|b_ols}}`). Running `vf verify` cross-checks claims against `ground_truth.json`, preventing empirical hallucinations and generating an audit certificate in `logs/validation/`.
 
 ---
 
