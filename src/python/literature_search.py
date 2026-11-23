@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -22,7 +23,8 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 OPENALEX_WORKS_API = "https://api.openalex.org/works"
-USER_AGENT = "AgenticResearchKit/1.0 (mailto:agentic-research-kit@local.dev)"
+USER_AGENT = "VeriFlow/1.0 (mailto:veriflow@local.dev)"
+CACHE_DIR = Path(".cache/openalex")
 
 
 def reconstruct_abstract(inverted_index: Optional[Dict[str, List[int]]]) -> str:
@@ -100,6 +102,22 @@ def search_openalex(
         params["filter"] = ",".join(filters)
 
     url = f"{OPENALEX_WORKS_API}?{urllib.parse.urlencode(params)}"
+    
+    # ── Local Caching ─────────────────────────────────────────────────────────
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    import hashlib
+    cache_key = hashlib.sha256(url.encode("utf-8")).hexdigest()
+    cache_file = CACHE_DIR / f"{cache_key}.json"
+
+    if cache_file.exists():
+        try:
+            return json.loads(cache_file.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+
+    # ── Rate limiting throttle ────────────────────────────────────────────────
+    time.sleep(1.0)
+
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
 
     try:
