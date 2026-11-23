@@ -1,8 +1,8 @@
 # VeriFlow
 
-**VeriFlow** is a deterministic, audit-proof empirical research and automated reporting pipeline designed for researchers, economists, data scientists, and policy analysts. 
+**VeriFlow** is a deterministic, audit-proof empirical research and automated reporting pipeline designed for researchers, analysts, data scientists, economists, and policy professionals. 
 
-VeriFlow eliminates empirical hallucinations by bridging econometric and analytical tools (**Stata**, **R**, **Python**, and **EViews**) directly to AI-assisted literature collection, model estimation, automated figure drafting, cryptographic verification, and multi-format publication (**PDF**, **Word**, **PowerPoint**).
+VeriFlow eliminates empirical hallucinations by bridging statistical and analytical tools (**Python**, **R**, **Stata**, and **EViews**) directly to AI-assisted literature collection, descriptive and causal data analysis, automated figure drafting, cryptographic verification, and multi-format publication (**PDF**, **Word**, **PowerPoint**).
 
 ---
 
@@ -93,8 +93,8 @@ VeriFlow adapts completely to your empirical methodology:
   * **Python**: `src/python/data_cleaning.py`
 * **Your Schema (`config/project_schema.yaml`):**
   Specify panel ID variables, project title, and numerical tolerance settings.
-* **Your Models & Metrics:**
-  Agent runs your specifications (e.g., Difference-in-Differences, Instrumental Variables, Fixed Effects) and exports the estimates into `outputs/metrics/ground_truth.json`.
+* **Your Analysis & Metrics:**
+  Whether computing summary statistics, crosstabs, A/B testing, survey weights, or complex econometric models (Fixed Effects, IV, DID), your scripts log key estimates and metrics into `outputs/metrics/ground_truth.json`.
 * **Your Literature:**
   Auto-search and fetch Open Access papers and BibTeX citations:
   ```bash
