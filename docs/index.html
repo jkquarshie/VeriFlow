@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VeriFlow — Deterministic Empirical Research & Reporting Pipeline</title>
+    <meta name="description" content="VeriFlow prevents empirical AI hallucinations by bridging Python, R, Stata, and EViews to deterministic audit gates, automated figure drafting, and publication deliverables.">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            500: '#0284c7',
+                            600: '#0369a1',
+                            700: '#075985',
+                            900: '#0c4a6e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased selection:bg-sky-500 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <span class="text-2xl font-black bg-gradient-to-r from-sky-400 to-blue-500 bg-clip-text text-transparent">VeriFlow</span>
+                <span class="text-xs uppercase tracking-wider font-semibold px-2 py-0.5 rounded-full bg-sky-950 text-sky-400 border border-sky-800">v1.0</span>
+            </div>
+            <div class="flex items-center space-x-6 text-sm font-medium">
+                <a href="#why" class="text-slate-300 hover:text-white transition">Why VeriFlow</a>
+                <a href="#workflow" class="text-slate-300 hover:text-white transition">Workflow</a>
+                <a href="#commands" class="text-slate-300 hover:text-white transition">CLI</a>
+                <a href="https://github.com/jkquarshie/VeriFlow" target="_blank" class="flex items-center space-x-2 bg-slate-800 hover:bg-slate-700 text-white px-4 py-2 rounded-lg border border-slate-700 transition">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="py-20 sm:py-28 max-w-5xl mx-auto px-4 text-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-sky-500/30 bg-sky-500/10 text-sky-400 text-xs font-semibold uppercase tracking-wider mb-6">
+            <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+            Replication & Verification Firewall
+        </div>
+        <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
+            Deterministic Empirical Research.<br>
+            <span class="bg-gradient-to-r from-sky-400 via-blue-400 to-indigo-400 bg-clip-text text-transparent">Zero AI Hallucinations.</span>
+        </h1>
+        <p class="text-lg sm:text-xl text-slate-300 max-w-3xl mx-auto mb-10 leading-relaxed">
+            VeriFlow bridges analytical engines (<span class="text-sky-400 font-semibold">Python</span>, <span class="text-sky-400 font-semibold">R</span>, <span class="text-sky-400 font-semibold">Stata</span>, <span class="text-sky-400 font-semibold">EViews</span>) directly to AI coding agents, cryptographic audit gates, and publication deliverables (Word, PDF, Slides).
+        </p>
+
+        <!-- Command snippet -->
+        <div class="max-w-xl mx-auto bg-slate-950 border border-slate-800 rounded-xl p-4 flex items-center justify-between text-left shadow-2xl font-mono text-sm text-sky-300">
+            <div class="flex items-center space-x-2 truncate">
+                <span class="text-slate-500 select-none">$</span>
+                <span>git clone https://github.com/jkquarshie/VeriFlow.git</span>
+            </div>
+            <button onclick="navigator.clipboard.writeText('git clone https://github.com/jkquarshie/VeriFlow.git'); this.innerText='Copied!'; setTimeout(() => this.innerText='Copy', 2000)" class="text-xs bg-slate-800 hover:bg-slate-700 text-slate-300 px-3 py-1.5 rounded transition">Copy</button>
+        </div>
+    </header>
+
+    <!-- Why VeriFlow / Feature Cards -->
+    <section id="why" class="py-20 border-t border-slate-800 bg-slate-950/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">Built for Integrity in the Age of AI</h2>
+                <p class="text-slate-400">Large Language Models excel at drafting, but frequently hallucinate statistics and citations. VeriFlow enforces mathematical fidelity.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="p-8 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-slate-700 transition">
+                    <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-500/20 text-sky-400 flex items-center justify-center font-bold text-xl mb-6">01</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Reconciliation Gate</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Claims drafted in reports (<code class="text-sky-300 text-xs bg-slate-950 px-1 py-0.5 rounded">{{0.155|b_ols}}</code>) are automatically reconciled against ground-truth code outputs. If a number doesn't match, compilation halts.
+                    </p>
+                </div>
+                <!-- Card 2 -->
+                <div class="p-8 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-slate-700 transition">
+                    <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-500/20 text-sky-400 flex items-center justify-center font-bold text-xl mb-6">02</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Engine-Agnostic</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Automatic detection of Stata MP/SE, R, Python, and EViews. Execute batch scripts and snapshots without modifying your preferred statistical toolchain.
+                    </p>
+                </div>
+                <!-- Card 3 -->
+                <div class="p-8 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-slate-700 transition">
+                    <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-500/20 text-sky-400 flex items-center justify-center font-bold text-xl mb-6">03</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Publication Ready</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Generates verified Word (<code class="text-xs text-sky-300">.docx</code>), publication PDF (<code class="text-xs text-sky-300">.pdf</code>), and executive slides (<code class="text-xs text-sky-300">.pptx</code>) styled with APA 7th edition citations and vector SVG figures.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workflow Diagram Section -->
+    <section id="workflow" class="py-20 border-t border-slate-800">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-white mb-4">The VeriFlow Lifecycle</h2>
+            <p class="text-slate-400 mb-12">Every empirical paper, descriptive summary, or policy deliverable follows six reproducible steps.</p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 font-mono text-sm">
+                <div class="p-4 rounded-xl bg-slate-950 border border-slate-800">
+                    <div class="text-xs text-slate-500 mb-1">STEP 1</div>
+                    <div class="text-sky-400 font-bold mb-2">vf doctor</div>
+                    <div class="text-xs text-slate-400">Environment diagnostic</div>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-950 border border-slate-800">
+                    <div class="text-xs text-slate-500 mb-1">STEP 2</div>
+                    <div class="text-sky-400 font-bold mb-2">vf contract</div>
+                    <div class="text-xs text-slate-400">Define protocols</div>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-950 border border-slate-800">
+                    <div class="text-xs text-slate-500 mb-1">STEP 3</div>
+                    <div class="text-sky-400 font-bold mb-2">vf estimate</div>
+                    <div class="text-xs text-slate-400">Batch model execution</div>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-950 border border-slate-800">
+                    <div class="text-xs text-slate-500 mb-1">STEP 4</div>
+                    <div class="text-sky-400 font-bold mb-2">vf figures</div>
+                    <div class="text-xs text-slate-400">Export PNG & SVG</div>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-950 border border-slate-800">
+                    <div class="text-xs text-slate-500 mb-1">STEP 5</div>
+                    <div class="text-sky-400 font-bold mb-2">vf verify</div>
+                    <div class="text-xs text-slate-400">Reconcile numbers</div>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-950 border border-slate-800">
+                    <div class="text-xs text-slate-500 mb-1">STEP 6</div>
+                    <div class="text-sky-400 font-bold mb-2">vf publish</div>
+                    <div class="text-xs text-slate-400">Word, PDF, & Slides</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Command Table -->
+    <section id="commands" class="py-20 border-t border-slate-800 bg-slate-950/40">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-white mb-8 text-center">Command Reference</h2>
+
+            <div class="overflow-x-auto border border-slate-800 rounded-xl bg-slate-900/80 shadow">
+                <table class="w-full text-left text-sm text-slate-300">
+                    <thead class="bg-slate-950 text-slate-400 uppercase font-mono text-xs border-b border-slate-800">
+                        <tr>
+                            <th class="px-6 py-4">Command</th>
+                            <th class="px-6 py-4">Category</th>
+                            <th class="px-6 py-4">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-800 font-mono">
+                        <tr>
+                            <td class="px-6 py-3.5 text-sky-400 font-bold">vf doctor</td>
+                            <td class="px-6 py-3.5 text-slate-400">Diagnostics</td>
+                            <td class="px-6 py-3.5 text-slate-300 font-sans">Verifies binaries, python libs, and detects engines</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-3.5 text-sky-400 font-bold">vf contract</td>
+                            <td class="px-6 py-3.5 text-slate-400">Protocol</td>
+                            <td class="px-6 py-3.5 text-slate-300 font-sans">Interactive questionnaire defining research parameters</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-3.5 text-sky-400 font-bold">vf estimate</td>
+                            <td class="px-6 py-3.5 text-slate-400">Analysis</td>
+                            <td class="px-6 py-3.5 text-slate-300 font-sans">Auto-selects engine and runs master batch estimation</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-3.5 text-sky-400 font-bold">vf figures</td>
+                            <td class="px-6 py-3.5 text-slate-400">Visuals</td>
+                            <td class="px-6 py-3.5 text-slate-300 font-sans">Generates publication-quality PNG and SVG charts</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-3.5 text-sky-400 font-bold">vf verify</td>
+                            <td class="px-6 py-3.5 text-slate-400">Audit Gate</td>
+                            <td class="px-6 py-3.5 text-slate-300 font-sans">Audits draft text numbers against ground-truth logs</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-3.5 text-sky-400 font-bold">vf publish</td>
+                            <td class="px-6 py-3.5 text-slate-400">Publishing</td>
+                            <td class="px-6 py-3.5 text-slate-300 font-sans">Compiles verified Word deliverable (.docx) with APA citations</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-3.5 text-sky-400 font-bold">vf publish-pdf</td>
+                            <td class="px-6 py-3.5 text-slate-400">Publishing</td>
+                            <td class="px-6 py-3.5 text-slate-300 font-sans">Compiles executive publication PDF (.pdf) via WeasyPrint</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-slate-800 text-center text-sm text-slate-500">
+        <p class="mb-2">VeriFlow is open source software released under the MIT License.</p>
+        <p>Maintained by <a href="https://github.com/jkquarshie" class="text-slate-400 hover:text-white transition">James Quarshie</a>.</p>
+    </footer>
+
+</body>
+</html>
