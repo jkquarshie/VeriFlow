@@ -1,6 +1,6 @@
 # VeriFlow
 
-**VeriFlow** is a deterministic, audit-proof empirical research and automated reporting pipeline designed for researchers, analysts, data scientists, economists, and policy professionals. 
+**VeriFlow** is an audit-proof empirical research and automated reporting pipeline designed for researchers, analysts, data scientists, economists, and policy professionals. 
 
 VeriFlow eliminates empirical hallucinations by bridging statistical and analytical tools (**Python**, **R**, **Stata**, and **EViews**) directly to AI-assisted literature collection, descriptive and causal data analysis, automated figure drafting, cryptographic verification, and multi-format publication (**PDF**, **Word**, **PowerPoint**).
 
@@ -10,7 +10,7 @@ VeriFlow eliminates empirical hallucinations by bridging statistical and analyti
 
 When using Large Language Models (LLMs) or coding agents (Claude Code, OpenCode, Gemini CLI, Cursor) for empirical research, agents can easily invent regression coefficients, hallucinate citations, or run analyses without reproducible code snapshots.
 
-VeriFlow solves this by establishing **strict deterministic guardrails**:
+VeriFlow solves this by establishing **strict computational guardrails**:
 1. **Zero Hallucinated Numbers**: Claims drafted in reports are mathematically reconciled against `outputs/metrics/ground_truth.json`.
 2. **Immutable Raw Data**: Raw datasets stored in `data/raw/` are strictly read-only.
 3. **Reproducible Snapshots**: Every estimation run automatically snapshots execution code, logs, and outputs in `logs/runs/`.
@@ -208,7 +208,7 @@ VeriFlow/
 * **Zero Plaintext Secrets**: Real API tokens are never committed. Templates live in `.env.example`, while `.env` and `.zotero` are protected by `.gitignore`.
 * **Path Masking**: Local database paths and sensitive directories are masked (`[REDACTED]`) in diagnostic logs.
 * **Command Whitelisting**: The `./vf` wrapper rejects unauthorized commands or shell chaining to prevent script injection.
-* **Deterministic Verification**: Output certificates with SHA-256 hashes are generated in `logs/validation/` on every verification run.
+* **Rigorous Verification**: Output certificates with SHA-256 hashes are generated in `logs/validation/` on every verification run.
 
 ---
 

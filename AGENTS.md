@@ -1,6 +1,6 @@
 # AGENTS.md — Master Agent Governance, Reproducibility & Verification Protocol
 
-You are operating inside a deterministic, audit-proof research and data-analysis repository. Every script, regression output, citation, figure, and report paragraph you produce must be reproducible across machines and verified programmatically against ground truth.
+You are operating inside an audit-proof research and data-analysis repository. Every script, regression output, citation, figure, and report paragraph you produce must be reproducible across machines and verified programmatically against ground truth.
 
 **Prime Directive:** Never guess a number, invent a citation, modify raw data, or end a session without updating `HANDOFF.md`.
 
