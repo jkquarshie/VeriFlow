@@ -1,16 +1,27 @@
 # VeriFlow
 
+
+<img width="1094" height="345" alt="Screenshot 2026-11-24 at 14 23 17" src="https://github.com/user-attachments/assets/fc58dc2a-c95a-4d29-9147-0a35ba751bbc" />
+
+
+
 **VeriFlow** is an audit-proof empirical research and automated reporting pipeline designed for researchers, analysts, data scientists, economists, and policy professionals. 
+
 
 VeriFlow eliminates empirical hallucinations by bridging statistical and analytical tools (**Python**, **R**, **Stata**, and **EViews**) directly to AI-assisted literature collection, descriptive and causal data analysis, automated figure drafting, cryptographic verification, and multi-format publication (**PDF**, **Word**, **PowerPoint**).
 
 ---
 
-## 🌟 Why VeriFlow?
+## Why VeriFlow?
 
-When using Large Language Models (LLMs) or coding agents (Claude Code, OpenCode, Gemini CLI, Cursor) for empirical research, agents can easily invent regression coefficients, hallucinate citations, or run analyses without reproducible code snapshots.
+<img width="1123" height="496" alt="Screenshot 2026-11-24 at 14 25 51" src="https://github.com/user-attachments/assets/93dba42f-393c-4212-92f8-5f4f53547c8b" />
+
+
+
+When using Large Language Models (LLMs) or coding agents (Claude Code, OpenCode, Gemini CLI, Cursor) for empirical research, agents can easily misquote regression coefficients, wrongly cite citations, or run analyses without reproducible code snapshots.
 
 VeriFlow solves this by establishing **strict computational guardrails**:
+
 1. **Zero Hallucinated Numbers**: Claims drafted in reports are mathematically reconciled against `outputs/metrics/ground_truth.json`.
 2. **Immutable Raw Data**: Raw datasets stored in `data/raw/` are strictly read-only.
 3. **Reproducible Snapshots**: Every estimation run automatically snapshots execution code, logs, and outputs in `logs/runs/`.
@@ -19,7 +30,7 @@ VeriFlow solves this by establishing **strict computational guardrails**:
 
 ---
 
-## 🚀 Quick Start
+## Quick Start Guide
 
 ### 1. Clone & Set Up Your Workspace
 You can clone VeriFlow directly as your new research project workspace:
@@ -48,7 +59,7 @@ The doctor automatically discovers which tools are installed on your system (Sta
 
 ---
 
-## 🤖 Working with AI Agents (Claude Code, OpenCode, Gemini CLI)
+## Working with AI Agents (Claude Code, OpenCode, Gemini CLI)
 
 VeriFlow is built natively for agentic workflows. All operating protocols and guardrails are defined in a single file: [`AGENTS.md`](AGENTS.md).
 
@@ -121,7 +132,7 @@ VeriFlow adapts completely to your empirical methodology:
 
 ---
 
-## 🛠️ Engine Auto-Selection & Manual Overrides
+## Engine Auto-Selection & Manual Overrides
 
 VeriFlow automatically detects your analytical software so you never have to remember custom commands:
 
@@ -143,7 +154,7 @@ You can always target a specific engine explicitly:
 
 ---
 
-## 📋 Comprehensive Command Reference
+## Comprehensive Command Reference
 
 All commands can be invoked either via `./vf <command>` or `make <command>`:
 
@@ -167,7 +178,7 @@ All commands can be invoked either via `./vf <command>` or `make <command>`:
 
 ---
 
-## 📁 Repository Layout
+## Repository Layout
 
 ```text
 VeriFlow/
@@ -203,7 +214,7 @@ VeriFlow/
 
 ---
 
-## 🔒 Security & Privacy
+## Security & Privacy
 
 * **Zero Plaintext Secrets**: Real API tokens are never committed. Templates live in `.env.example`, while `.env` and `.zotero` are protected by `.gitignore`.
 * **Path Masking**: Local database paths and sensitive directories are masked (`[REDACTED]`) in diagnostic logs.
@@ -212,7 +223,7 @@ VeriFlow/
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please follow these guidelines:
 1. Ensure `vf test` and `vf doctor` pass cleanly before submitting changes.
@@ -221,6 +232,6 @@ Contributions are welcome! Please follow these guidelines:
 
 ---
 
-## 📜 License
+## License
 
 MIT License. See [LICENSE](LICENSE) for details.
